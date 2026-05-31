@@ -108,8 +108,8 @@ cat <<'SETUP_SHAR_EOF'> setup.shar
 # To extract the files from this archive, save it to some FILE, remove
 # everything before the '#!/bin/sh' line above, then type 'sh FILE'.
 #
-lock_dir=_sh19518
-# Made on 2026-05-27 07:32 CEST by <ajensen@old-beaver>.
+lock_dir=_sh16062
+# Made on 2026-06-02 08:43 CEST by <ajensen@old-beaver>.
 # Source directory was '/home/ajensen/Documents/workspace/github/unix-config/src'.
 #
 # Existing files will *not* be overwritten, unless '-c' is specified.
@@ -130,6 +130,8 @@ lock_dir=_sh19518
 #    832 -rw-rw-r-- dot/Xresources
 #    832 -rw-rw-r-- dot/Xresources_user
 #   4076 -rw-rw-r-- dot/XWinrc
+#   5773 -rwxrwxr-x scripts/yosys-atf15xx
+#   6858 -rwxrwxr-x scripts/yosys-atf15xx-fitter
 #    977 -rw-rw-r-- scripts/bshell
 #    724 -rw-rw-r-- scripts/bshell.bat
 #   2541 -rw-rw-r-- scripts/byzanz-helper
@@ -1235,7 +1237,7 @@ test `LC_ALL=C wc -c < 'dot/XWinrc'` -ne 4076 && \
   ${echo} "restoration warning:  size of 'dot/XWinrc' is not 4076"
   fi
 fi
-# ============= scripts/bshell ==============
+# ============= scripts/yosys-atf15xx ==============
 if test ! -d 'scripts'; then
   mkdir 'scripts'
 if test $? -eq 0
@@ -1244,6 +1246,356 @@ else ${echo} "x - failed to create directory scripts."
      exit 1
 fi
 fi
+if test -n "${keep_file}" && test -f 'scripts/yosys-atf15xx'
+then
+${echo} "x - SKIPPING scripts/yosys-atf15xx (file already exists)"
+
+else
+${echo} "x - extracting scripts/yosys-atf15xx (text)"
+  sed 's/^X//' << 'SHAR_EOF' | uudecode &&
+begin 600 scripts/yosys-atf15xx
+M(R$O=7-R+V)I;B]E;G8@+5,@8F%S:`H*(R!#<F5A=&5D(&)Y(&%R9V)A<V@M
+M:6YI="!V,BXQ,2XP"B,@4F5A<G)A;F=E('1H92!O<F1E<B!O9B!O<'1I;VYS
+M(&)E;&]W(&%C8V]R9&EN9R!T;R!W:&%T('EO=2!W;W5L9"!L:6ME('1O('-E
+M92!I;B!T:&4@:&5L<"!M97-S86=E+@HC($%21U]/4%1)3TY!3%]324Y'3$4H
+M6V-E;&QS72Q;8UTL6U1H92!C96QL<RYL:6(@9FEL92!P871H72Q;?B\N;&]C
+M86PO<VAA<F4O>6]S>7,M871F,35X>"]C96QL<RYL:6)=*0HC($%21U]/4%1)
+M3TY!3%]324Y'3$4H6W1E8VAM87!=+%MT72Q;5&AE('1E8VAM87`N=B!V97)I
+M;&]G(&9I;&4@<&%T:%TL6WXO+FQO8V%L+W-H87)E+WEO<WES+6%T9C$U>'@O
+M=&5C:&UA<"YV72D*(R!!4D=?4$]3251)3TY!3%]324Y'3$4H6VEN<'5T72Q;
+M5&AE("<N=FAD)R!O<B`G+G8G(&9I;&4@=&\@<')O8V5S<UTL6UTI"B,@05)'
+M7T1%1D%53%137U!/4RA;72D*(R!!4D=?2$5,4"A;4G5N("=Y;W-Y<R<@;VX@
+M/&EN<'5T/B!W:71H($%41C$U>'@@<W5P<&]R="Y=*0HC($%21T)!4TA?1T\H
+M*0HC(&YE961E9"!B96-A=7-E(&]F($%R9V)A<V@@+2T^(&TT7VEG;F]R92A;
+M"B,C(R!35$%25"!/1B!#3T1%($=%3D52051%1"!"62!!<F=B87-H('8R+C$Q
+M+C`@;VYE(&QI;F4@86)O=F4@(R,C"B,@07)G8F%S:"!I<R!A(&)A<V@@8V]D
+M92!G96YE<F%T;W(@=7-E9"!T;R!G970@87)G=6UE;G1S('!A<G-I;F<@<FEG
+M:'0N"B,@07)G8F%S:"!I<R!&4D5%(%-/1E1705)%+"!S964@:'1T<',Z+R]A
+M<F=B87-H+F1E=B!F;W(@;6]R92!I;F9O"@H*9&EE*"D*>PH);&]C86P@7W)E
+M=#TB)'LR.BTQ?2(*"71E<W0@(B1[7U!224Y47TA%3%`Z+6YO?2(@/2!Y97,@
+M)B8@<')I;G1?:&5L<"`^)C(*"65C:&\@(B0Q(B`^)C(*"65X:70@(B1[7W)E
+M='TB"GT*"@IB96=I;G-?=VET:%]S:&]R=%]O<'1I;VXH*0I["@EL;V-A;"!F
+M:7)S=%]O<'1I;VX@86QL7W-H;W)T7V]P=&EO;G,])V-T:"<*"69I<G-T7V]P
+M=&EO;CTB)'LQ.C`Z,7TB"@ET97-T("(D86QL7W-H;W)T7V]P=&EO;G,B(#T@
+M(B1[86QL7W-H;W)T7V]P=&EO;G,O)&9I<G-T7V]P=&EO;B]](B`F)B!R971U
+M<FX@,2!\?"!R971U<FX@,`I]"@HC(%1(12!$149!54Q44R!)3DE424%,25I!
+M5$E/3B`M(%!/4TE424].04Q3"E]P;W-I=&EO;F%L<STH*0I?87)G7VEN<'5T
+M/0HC(%1(12!$149!54Q44R!)3DE424%,25I!5$E/3B`M($]05$E/3D%,4PI?
+M87)G7V-E;&QS/2)^+RYL;V-A;"]S:&%R92]Y;W-Y<RUA=&8Q-7AX+V-E;&QS
+M+FQI8B(*7V%R9U]T96-H;6%P/2)^+RYL;V-A;"]S:&%R92]Y;W-Y<RUA=&8Q
+M-7AX+W1E8VAM87`N=B(*"@IP<FEN=%]H96QP*"D*>PH)<')I;G1F("<E<UQN
+M)R`B4G5N("=Y;W-Y<R<@;VX@/&EN<'5T/B!W:71H($%41C$U>'@@<W5P<&]R
+M="XB"@EP<FEN=&8@)U5S86=E.B`E<R!;+6-\+2UC96QL<R`\87)G/ET@6RUT
+M?"TM=&5C:&UA<"`\87)G/ET@6RUH?"TM:&5L<%T@/&EN<'5T/EQN)R`B)"AB
+M87-E;F%M92`B)#`B*2(*"7!R:6YT9B`G7'0E<UQN)R`B/&EN<'5T/CH@5&AE
+M("<N=FAD)R!O<B`G+G8G(&9I;&4@=&\@<')O8V5S<R(*"7!R:6YT9B`G7'0E
+M<UQN)R`B+6,L("TM8V5L;',Z(%1H92!C96QL<RYL:6(@9FEL92!P871H("AD
+M969A=6QT.B`G?B\N;&]C86PO<VAA<F4O>6]S>7,M871F,35X>"]C96QL<RYL
+M:6(G*2(*"7!R:6YT9B`G7'0E<UQN)R`B+70L("TM=&5C:&UA<#H@5&AE('1E
+M8VAM87`N=B!V97)I;&]G(&9I;&4@<&%T:"`H9&5F875L=#H@)WXO+FQO8V%L
+M+W-H87)E+WEO<WES+6%T9C$U>'@O=&5C:&UA<"YV)RDB"@EP<FEN=&8@)UQT
+M)7-<;B<@(BUH+"`M+6AE;'`Z(%!R:6YT<R!H96QP(@I]"@H*<&%R<V5?8V]M
+M;6%N9&QI;F4H*0I["@E?<&]S:71I;VYA;'-?8V]U;G0],`H);&]C86P@7VME
+M>0H)=VAI;&4@=&5S="`D(R`M9W0@,`H)9&\*"0E?:V5Y/2(D,2(*"0EC87-E
+M("(D7VME>2(@:6X*"0D)+6-\+2UC96QL<RD*"0D)"71E<W0@)",@+6QT(#(@
+M)B8@9&EE(")-:7-S:6YG('9A;'5E(&9O<B!T:&4@;W!T:6]N86P@87)G=6UE
+M;G0@)R1?:V5Y)RXB(#$*"0D)"5]A<F=?8V5L;',](B0R(@H)"0D)<VAI9G0*
+M"0D)"3L["@D)"2TM8V5L;',]*BD*"0D)"5]A<F=?8V5L;',](B1[7VME>2,C
+M+2UC96QL<SU](@H)"0D).SL*"0D)+6,J*0H)"0D)7V%R9U]C96QL<STB)'M?
+M:V5Y(R,M8WTB"@D)"0D[.PH)"0DM='PM+71E8VAM87`I"@D)"0ET97-T("0C
+M("UL="`R("8F(&1I92`B36ES<VEN9R!V86QU92!F;W(@=&AE(&]P=&EO;F%L
+M(&%R9W5M96YT("<D7VME>2<N(B`Q"@D)"0E?87)G7W1E8VAM87`](B0R(@H)
+M"0D)<VAI9G0*"0D)"3L["@D)"2TM=&5C:&UA<#TJ*0H)"0D)7V%R9U]T96-H
+M;6%P/2(D>U]K97DC(RTM=&5C:&UA<#U](@H)"0D).SL*"0D)+70J*0H)"0D)
+M7V%R9U]T96-H;6%P/2(D>U]K97DC(RUT?2(*"0D)"3L["@D)"2UH?"TM:&5L
+M<"D*"0D)"7!R:6YT7VAE;'`*"0D)"65X:70@,`H)"0D).SL*"0D)+6@J*0H)
+M"0D)<')I;G1?:&5L<`H)"0D)97AI="`P"@D)"0D[.PH)"0DJ*0H)"0D)7VQA
+M<W1?<&]S:71I;VYA;#TB)#$B"@D)"0E?<&]S:71I;VYA;',K/2@B)%]L87-T
+M7W!O<VET:6]N86PB*0H)"0D)7W!O<VET:6]N86QS7V-O=6YT/20H*%]P;W-I
+M=&EO;F%L<U]C;W5N="`K(#$I*0H)"0D).SL*"0EE<V%C"@D)<VAI9G0*"61O
+M;F4*?0H*"FAA;F1L95]P87-S961?87)G<U]C;W5N="@I"GL*"6QO8V%L(%]R
+M97%U:7)E9%]A<F=S7W-T<FEN9STB)VEN<'5T)R(*"71E<W0@(B1[7W!O<VET
+M:6]N86QS7V-O=6YT?2(@+6=E(#$@?'P@7U!224Y47TA%3%`]>65S(&1I92`B
+M1D%404P@15)23U(Z($YO="!E;F]U9V@@<&]S:71I;VYA;"!A<F=U;65N=',@
+M+2!W92!R97%U:7)E(&5X86-T;'D@,2`H;F%M96QY.B`D7W)E<75I<F5D7V%R
+M9W-?<W1R:6YG*2P@8G5T(&=O="!O;FQY("1[7W!O<VET:6]N86QS7V-O=6YT
+M?2XB(#$*"71E<W0@(B1[7W!O<VET:6]N86QS7V-O=6YT?2(@+6QE(#$@?'P@
+M7U!224Y47TA%3%`]>65S(&1I92`B1D%404P@15)23U(Z(%1H97)E('=E<F4@
+M<W!U<FEO=7,@<&]S:71I;VYA;"!A<F=U;65N=',@+2TM('=E(&5X<&5C="!E
+M>&%C=&QY(#$@*&YA;65L>3H@)%]R97%U:7)E9%]A<F=S7W-T<FEN9RDL(&)U
+M="!G;W0@)'M?<&]S:71I;VYA;'-?8V]U;G1]("AT:&4@;&%S="!O;F4@=V%S
+M.B`G)'M?;&%S=%]P;W-I=&EO;F%L?2<I+B(@,0I]"@H*87-S:6=N7W!O<VET
+M:6]N86Q?87)G<R@I"GL*"6QO8V%L(%]P;W-I=&EO;F%L7VYA;64@7W-H:69T
+M7V9O<CTD,0H)7W!O<VET:6]N86Q?;F%M97,](E]A<F=?:6YP=70@(@H*"7-H
+M:69T("(D7W-H:69T7V9O<B(*"69O<B!?<&]S:71I;VYA;%]N86UE(&EN("1[
+M7W!O<VET:6]N86Q?;F%M97-]"@ED;PH)"71E<W0@)",@+6=T(#`@?'P@8G)E
+M86L*"0EE=F%L("(D7W!O<VET:6]N86Q?;F%M93U<)'LQ?2(@?'P@9&EE(")%
+M<G)O<B!D=7)I;F<@87)G=6UE;G0@<&%R<VEN9RP@<&]S<VEB;'D@86X@07)G
+M8F%S:"!B=6<N(B`Q"@D)<VAI9G0*"61O;F4*?0H*<&%R<V5?8V]M;6%N9&QI
+M;F4@(B1`(@IH86YD;&5?<&%S<V5D7V%R9W-?8V]U;G0*87-S:6=N7W!O<VET
+M:6]N86Q?87)G<R`Q("(D>U]P;W-I=&EO;F%L<UM`77TB"@HC($]42$52(%-4
+M549&($=%3D52051%1"!"62!!<F=B87-H"@HC(R,@14Y$($]&($-/1$4@1T5.
+M15)!5$5$($)9($%R9V)A<V@@*'-O<G1O9BD@(R,C(%TI"B,@6R`\+2T@;F5E
+M9&5D(&)E8V%U<V4@;V8@07)G8F%S:`H*"B,@=G9V("!03$%#12!93U52($-/
+M1$4@2$5212`@=G9V"@IC87-E("(D*'5N86UE("UO*2(@:6X*("`@($-Y9W=I
+M;GQ-<WES*0H@("`@("`@(%!!5$@R5TE./2)C>6=P871H("UA("UW(@H@("`@
+M("`@(%!!5$@R3$]#04P](F-Y9W!A=&@@+6$@+74B"B`@("`@("`@4E5.15A%
+M/0H@("`@("`@(#L["B`@("`J*0H)("`@(%!!5$@R5TE./2)W:6YE<&%T:"`M
+M=R(*"2`@("!0051(,DQ/0T%,/2)W:6YE<&%T:"`M=2(*"2`@("!254Y%6$4]
+M=VEN90H@("`@("`@(%L@+7H@(B1[5TE.15!2149)6'TB(%T@)B8@9&EE(")7
+M24Y%4%)%1DE8(&ES(&YO="!S970B(#$*("`@("`@("!;("(D>U=)3D5!4D-(
+M?2(@(3T@(G=I;C,R(B!=("8F(&1I92`B5TE.14%20T@@:7,@;F]T('-E="!T
+M;R`G=VEN,S(G(B`Q"B`@("`@("`@:68@6R`M;B`B)'M?87)G7V9I='1E<G-?
+M<&%T:'TB(%T[('1H96X*("`@("`@("`@("`@5TE.15!!5$@](B1[7V%R9U]F
+M:71T97)S7W!A=&A].R1[5TE.15!!5$A](@H@("`@("`@(&9I"B`@("`@("`@
+M.SL*97-A8PH*5D524TE/3CTB)"AY;W-Y<R`M+79E<G-I;VX@?"!A=VL@)WMP
+M<FEN="`D,GTG*2(*3%-"2418/2(B"FEF(%L@(B1615)324].(B`G/B<@(C`N
+M,S`K,C`B(%T[('1H96X*("`@($Q30DE$6#TB+6QS8FED>"(*9FD*"DE.4%54
+M7T1)4CTB)"AD:7)N86UE("(D>U]A<F=?:6YP=71](BDB"DE.4%547T9)3$4]
+M(B0H8F%S96YA;64@(B1[7V%R9U]I;G!U='TB*2(*3D%-13TB)'M)3E!55%]&
+M24Q%)2XJ?2(*15A4/2(D>TE.4%547T9)3$4C(RHN?2(*"F-A<V4@(B1[15A4
+M+"Q](B!I;@H@("`@=FAD?'9H9&PI(%)%041?24Y0550]9VAD;#L["B`@("!V
+M*2`@("`@("`@4D5!1%])3E!55#UR96%D7W9E<FEL;V<[.PH@("`@*BD@("`@
+M("`@(&1I92`B56YK;F]W;B!F:6QE('1Y<&4@97AT96YS:6]N.B`G+B1[15A4
+M?2<B(#$[.PIE<V%C"@IC9"`B)'M)3E!55%]$25)](@IY;W-Y<R`\/$5/1@IR
+M96%D7VQI8F5R='D@+6QI8B`D>U]A<F=?8V5L;'-]"B1[4D5!1%])3E!55'T@
+M)'M.04U%?2XD>T585'T*=')I8G5F"G-Y;G1H("UF;&%T=&5N("UN;V%B8R`M
+M875T;RUT;W`*=&5C:&UA<"`M;6%P("1[7V%R9U]T96-H;6%P?2`M1"!S:VEP
+M7T1&1D5?6%A?"G-I;7!L96UA<`ID9F9L:6)M87`@+6QI8F5R='D@)'M?87)G
+M7V-E;&QS?0IA8F,@+6QI8F5R='D@)'M?87)G7V-E;&QS?0HC:&EL;VUA<"`M
+M:&EC96QL(%9#0R!8("UL;V-E;&P@1TY$(%@*:6]P861M87`@+6)I=',@+6EN
+M<&%D($E.0E5&(%$Z02`M;W5T<&%D($)51B!!.E$@+71O=71P860@5%))($5.
+M03I!.E$@+71I;F]U='!A9"!B:6)U9B!%3CI1.D$Z4$%$"F-L96%N"FAI97)A
+M<F-H>0IS<&QI=&YE=',@+69O<FUA="!?"G)E;F%M92`M=VER92`M<W5F9FEX
+M(%]R96<@=#HJ1$9&*@IR96YA;64@+7=I<F4@+7-U9F9I>"!?8V]M8@ID96QE
+M=&4@=#I<)'-C;W!E:6YF;PIW<FET95]E9&EF("1[3%-"2418?2`D>TY!345]
+M+F5D:68*14]&"@I8251#3T1%/2(D/R(*:68@6R`B)'M8251#3T1%?2(@(3T@
+M)S`G(%T[('1H96X@97AI="`B)'M8251#3T1%?2([(&9I"@HC(%1H92!!=&UE
+M;"!T;V]L<R!N965D('1H92!B:70@;W)D97(@;V8@=&AE(&%R<F%Y('!O<G1S
+M(')E=F5R<V5D+"!S;R!B:70@,"!I<R!T:&4@3%-"+@HC(%-E92!H='1P<SHO
+M+V=I=&AU8BYC;VTO66]S>7-(42]Y;W-Y<R]I<W-U97,O-38X"B,*(R!4:&ES
+M(&-H86YG97,Z"B,@("`@*'!O<G0@*&%R<F%Y($%$1%(@,38I("AD:7)E8W1I
+M;VX@24Y0550I*0HC('1O.@HC("`@("AP;W)T("AA<G)A>2`H<F5N86UE($%$
+M1%(@(D%$1%(H,34Z,"DB*2`Q-BD@*&1I<F5C=&EO;B!)3E!55"DI"@II9B!;
+M("UZ("(D3%-"2418(B!=.R!T:&5N"B`@("!P97)L("UP:64@)W,O7"AA<G)A
+M>5QS*RA<=RLI7',K*%QD*RDO(BAA<G)A>2`H<F5N86UE("0Q(%PB)#$H(B`N
+M("@D,B`M(#$I("X@(CHP*5PB*2`D,B(O9V4[)R`\("1[3D%-17TN961I9@IF
+M:0H*(R!>7EX@(%1%4DU)3D%412!93U52($-/1$4@0D5&3U)%(%1(12!"3U14
+M3TT@05)'0D%32"!-05)+15(@(%Y>7@H*(R!=(#PM+2!N965D960@8F5C875S
+-92!O9B!!<F=B87-H"E)+
+`
+end
+SHAR_EOF
+  (set 20 26 06 02 08 43 20 'scripts/yosys-atf15xx'
+   eval "${shar_touch}") && \
+  chmod 0775 'scripts/yosys-atf15xx'
+if test $? -ne 0
+then ${echo} "restore of scripts/yosys-atf15xx failed"
+fi
+  if ${md5check}
+  then (
+       ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'scripts/yosys-atf15xx': 'MD5 check failed'
+       ) << \SHAR_EOF
+d79d4171e98eb2c65ab4d8015b7ef61e  scripts/yosys-atf15xx
+SHAR_EOF
+
+else
+test `LC_ALL=C wc -c < 'scripts/yosys-atf15xx'` -ne 5773 && \
+  ${echo} "restoration warning:  size of 'scripts/yosys-atf15xx' is not 5773"
+  fi
+fi
+# ============= scripts/yosys-atf15xx-fitter ==============
+if test ! -d 'scripts'; then
+  mkdir 'scripts'
+if test $? -eq 0
+then ${echo} "x - created directory scripts."
+else ${echo} "x - failed to create directory scripts."
+     exit 1
+fi
+fi
+if test -n "${keep_file}" && test -f 'scripts/yosys-atf15xx-fitter'
+then
+${echo} "x - SKIPPING scripts/yosys-atf15xx-fitter (file already exists)"
+
+else
+${echo} "x - extracting scripts/yosys-atf15xx-fitter (text)"
+  sed 's/^X//' << 'SHAR_EOF' | uudecode &&
+begin 600 scripts/yosys-atf15xx-fitter
+M(R$O=7-R+V)I;B]E;G8@+5,@8F%S:`H*(R!#<F5A=&5D(&)Y(&%R9V)A<V@M
+M:6YI="!V,BXQ,2XP"B,@4F5A<G)A;F=E('1H92!O<F1E<B!O9B!O<'1I;VYS
+M(&)E;&]W(&%C8V]R9&EN9R!T;R!W:&%T('EO=2!W;W5L9"!L:6ME('1O('-E
+M92!I;B!T:&4@:&5L<"!M97-S86=E+@HC($%21U]/4%1)3TY!3%]324Y'3$4H
+M6V9I='1E<G,M<&%T:%TL6V9=+%M4:&4@=VEN9&]W<R!P871H('1O('1H92!F
+M:71T97)S(&1I<F5C=&]R>5TL6T,Z7%Q!5$U%3%]03%-?5&]O;'-<7%!R;V-H
+M:7!<7'!L9&9I=%TI"B,@05)'7T]05$E/3D%,7U-)3D=,12A;9&5V:6-E72Q;
+M9%TL6U1H92!D979I8V4@:61E;G1I9FEE<ETL6T%41C$U,#A!4UTI"B,@05)'
+M7T]05$E/3D%,7U-)3D=,12A;<&%C:V%G95TL6W!=+%M4:&4@9&5V:6-E)W,@
+M<&%C:V%G95TL6U!,0T,X-%TI"B,@05)'7T]05$E/3D%,7U-)3D=,12A;<W!E
+M961=+%MS72Q;5&AE(&1E=FEC92=S('-P965D72Q;,35=*0HC($%21U]03U-)
+M5$E/3D%,7U-)3D=,12A;:6YP=71=+%M4:&4@)RYE9&EF)R!F:6QE('1O('!R
+M;V-E<W-=+%M=*0HC($%21U]03U-)5$E/3D%,7T1/54),141!4T@H6UTI"B,@
+M05)'7TQ%1E1/5D524RA;17AT<F$@87)G=6UE;G1S(&9O<B!T:&4@9FET=&5R
+M("AO<'1I;VYA;"E=*0HC($%21U]$149!54Q44U]03U,H6UTI"B,@05)'7TA%
+M3%`H6U)U;B!T:&4@051-14P@9FET=&5R(&]N('1H92!S<&5C:69I960@141)
+M1B!F:6QE('1O('!R;V1U8V4@82!*140@9FEL92Y<;D%U=&]M871I8V%L;'D@
+M=7-E<R!7:6YE('1O(')U;B!T:&4@9FET=&5R(&EF(&YO="!O;B!7:6YD;W=S
+M+ETI"B,@05)'0D%32%]'3R@I"B,@;F5E9&5D(&)E8V%U<V4@;V8@07)G8F%S
+M:"`M+3X@;31?:6=N;W)E*%L*(R,C(%-405)4($]&($-/1$4@1T5.15)!5$5$
+M($)9($%R9V)A<V@@=C(N,3$N,"!O;F4@;&EN92!A8F]V92`C(R,*(R!!<F=B
+M87-H(&ES(&$@8F%S:"!C;V1E(&=E;F5R871O<B!U<V5D('1O(&=E="!A<F=U
+M;65N=',@<&%R<VEN9R!R:6=H="X*(R!!<F=B87-H(&ES($92144@4T]&5%=!
+M4D4L('-E92!H='1P<SHO+V%R9V)A<V@N9&5V(&9O<B!M;W)E(&EN9F\*"@ID
+M:64H*0I["@EL;V-A;"!?<F5T/2(D>S(Z+3%](@H)=&5S="`B)'M?4%))3E1?
+M2$5,4#HM;F]](B`]('EE<R`F)B!P<FEN=%]H96QP(#XF,@H)96-H;R`B)#$B
+M(#XF,@H)97AI="`B)'M?<F5T?2(*?0H*"F)E9VEN<U]W:71H7W-H;W)T7V]P
+M=&EO;B@I"GL*"6QO8V%L(&9I<G-T7V]P=&EO;B!A;&Q?<VAO<G1?;W!T:6]N
+M<STG9F1P<V@G"@EF:7)S=%]O<'1I;VX](B1[,3HP.C%](@H)=&5S="`B)&%L
+M;%]S:&]R=%]O<'1I;VYS(B`]("(D>V%L;%]S:&]R=%]O<'1I;VYS+R1F:7)S
+M=%]O<'1I;VXO?2(@)B8@<F5T=7)N(#$@?'P@<F5T=7)N(#`*?0H*(R!42$4@
+M1$5&055,5%,@24Y)5$E!3$E:051)3TX@+2!03U-)5$E/3D%,4PI?<&]S:71I
+M;VYA;',]*"D*7V%R9U]I;G!U=#T*7V%R9U]L969T;W9E<G,]*"D*(R!42$4@
+M1$5&055,5%,@24Y)5$E!3$E:051)3TX@+2!/4%1)3TY!3%,*7V%R9U]F:71T
+M97)S7W!A=&@](D,Z7%Q!5$U%3%]03%-?5&]O;'-<7%!R;V-H:7!<7'!L9&9I
+M="(*7V%R9U]D979I8V4](D%41C$U,#A!4R(*7V%R9U]P86-K86=E/2)03$-#
+M.#0B"E]A<F=?<W!E960](C$U(@H*"G!R:6YT7VAE;'`H*0I["@EP<FEN=&8@
+M)R5S7&XG(")2=6X@=&AE($%4345,(&9I='1E<B!O;B!T:&4@<W!E8VEF:65D
+M($5$248@9FEL92!T;R!P<F]D=6-E(&$@2D5$(&9I;&4N"D%U=&]M871I8V%L
+M;'D@=7-E<R!7:6YE('1O(')U;B!T:&4@9FET=&5R(&EF(&YO="!O;B!7:6YD
+M;W=S+B(*"7!R:6YT9B`G57-A9V4Z("5S(%LM9GPM+69I='1E<G,M<&%T:"`\
+M87)G/ET@6RUD?"TM9&5V:6-E(#QA<F<^72!;+7!\+2UP86-K86=E(#QA<F<^
+M72!;+7-\+2US<&5E9"`\87)G/ET@6RUH?"TM:&5L<%T@6RTM72`\:6YP=70^
+M("XN+B!<;B<@(B0H8F%S96YA;64@(B0P(BDB"@EP<FEN=&8@)UQT)7-<;B<@
+M(CQI;G!U=#XZ(%1H92`G+F5D:68G(&9I;&4@=&\@<')O8V5S<R(*"7!R:6YT
+M9B`G7'0E<UQN)R`B+BXN(#H@17AT<F$@87)G=6UE;G1S(&9O<B!T:&4@9FET
+M=&5R("AO<'1I;VYA;"DB"@EP<FEN=&8@)UQT)7-<;B<@(BUF+"`M+69I='1E
+M<G,M<&%T:#H@5&AE('=I;F1O=W,@<&%T:"!T;R!T:&4@9FET=&5R<R!D:7)E
+M8W1O<GD@*&1E9F%U;'0Z("=#.EQ<051-14Q?4$Q37U1O;VQS7%Q0<F]C:&EP
+M7%QP;&1F:70G*2(*"7!R:6YT9B`G7'0E<UQN)R`B+60L("TM9&5V:6-E.B!4
+M:&4@9&5V:6-E(&ED96YT:69I97(@*&1E9F%U;'0Z("=!5$8Q-3`X05,G*2(*
+M"7!R:6YT9B`G7'0E<UQN)R`B+7`L("TM<&%C:V%G93H@5&AE(&1E=FEC92=S
+M('!A8VMA9V4@*&1E9F%U;'0Z("=03$-#.#0G*2(*"7!R:6YT9B`G7'0E<UQN
+M)R`B+7,L("TM<W!E960Z(%1H92!D979I8V4G<R!S<&5E9"`H9&5F875L=#H@
+M)S$U)RDB"@EP<FEN=&8@)UQT)7-<;B<@(BUH+"`M+6AE;'`Z(%!R:6YT<R!H
+M96QP(@I]"@H*<&%R<V5?8V]M;6%N9&QI;F4H*0I["@E?<&]S:71I;VYA;'-?
+M8V]U;G0],`H);&]C86P@7VME>0H)=VAI;&4@=&5S="`D(R`M9W0@,`H)9&\*
+M"0E?:V5Y/2(D,2(*"0EI9B!T97-T("(D7VME>2(@/2`G+2TG"@D)=&AE;@H)
+M"0ES:&EF=`H)"0ET97-T("0C("UG="`P('Q\(&)R96%K"@D)"5]P;W-I=&EO
+M;F%L<RL]*"(D0"(I"@D)"5]P;W-I=&EO;F%L<U]C;W5N=#TD*"A?<&]S:71I
+M;VYA;'-?8V]U;G0@*R`D(RDI"@D)"7-H:69T("0H*"0C("T@,2DI"@D)"5]L
+M87-T7W!O<VET:6]N86P](B0Q(@H)"0EB<F5A:PH)"69I"@D)8V%S92`B)%]K
+M97DB(&EN"@D)"2UF?"TM9FET=&5R<RUP871H*0H)"0D)=&5S="`D(R`M;'0@
+M,B`F)B!D:64@(DUI<W-I;F<@=F%L=64@9F]R('1H92!O<'1I;VYA;"!A<F=U
+M;65N="`G)%]K97DG+B(@,0H)"0D)7V%R9U]F:71T97)S7W!A=&@](B0R(@H)
+M"0D)<VAI9G0*"0D)"3L["@D)"2TM9FET=&5R<RUP871H/2HI"@D)"0E?87)G
+M7V9I='1E<G-?<&%T:#TB)'M?:V5Y(R,M+69I='1E<G,M<&%T:#U](@H)"0D)
+M.SL*"0D)+68J*0H)"0D)7V%R9U]F:71T97)S7W!A=&@](B1[7VME>2,C+69]
+M(@H)"0D).SL*"0D)+61\+2UD979I8V4I"@D)"0ET97-T("0C("UL="`R("8F
+M(&1I92`B36ES<VEN9R!V86QU92!F;W(@=&AE(&]P=&EO;F%L(&%R9W5M96YT
+M("<D7VME>2<N(B`Q"@D)"0E?87)G7V1E=FEC93TB)#(B"@D)"0ES:&EF=`H)
+M"0D).SL*"0D)+2UD979I8V4]*BD*"0D)"5]A<F=?9&5V:6-E/2(D>U]K97DC
+M(RTM9&5V:6-E/7TB"@D)"0D[.PH)"0DM9"HI"@D)"0E?87)G7V1E=FEC93TB
+M)'M?:V5Y(R,M9'TB"@D)"0D[.PH)"0DM<'PM+7!A8VMA9V4I"@D)"0ET97-T
+M("0C("UL="`R("8F(&1I92`B36ES<VEN9R!V86QU92!F;W(@=&AE(&]P=&EO
+M;F%L(&%R9W5M96YT("<D7VME>2<N(B`Q"@D)"0E?87)G7W!A8VMA9V4](B0R
+M(@H)"0D)<VAI9G0*"0D)"3L["@D)"2TM<&%C:V%G93TJ*0H)"0D)7V%R9U]P
+M86-K86=E/2(D>U]K97DC(RTM<&%C:V%G93U](@H)"0D).SL*"0D)+7`J*0H)
+M"0D)7V%R9U]P86-K86=E/2(D>U]K97DC(RUP?2(*"0D)"3L["@D)"2US?"TM
+M<W!E960I"@D)"0ET97-T("0C("UL="`R("8F(&1I92`B36ES<VEN9R!V86QU
+M92!F;W(@=&AE(&]P=&EO;F%L(&%R9W5M96YT("<D7VME>2<N(B`Q"@D)"0E?
+M87)G7W-P965D/2(D,B(*"0D)"7-H:69T"@D)"0D[.PH)"0DM+7-P965D/2HI
+M"@D)"0E?87)G7W-P965D/2(D>U]K97DC(RTM<W!E960]?2(*"0D)"3L["@D)
+M"2US*BD*"0D)"5]A<F=?<W!E960](B1[7VME>2,C+7-](@H)"0D).SL*"0D)
+M+6A\+2UH96QP*0H)"0D)<')I;G1?:&5L<`H)"0D)97AI="`P"@D)"0D[.PH)
+M"0DM:"HI"@D)"0EP<FEN=%]H96QP"@D)"0EE>&ET(#`*"0D)"3L["@D)"2HI
+M"@D)"0E?;&%S=%]P;W-I=&EO;F%L/2(D,2(*"0D)"5]P;W-I=&EO;F%L<RL]
+M*"(D7VQA<W1?<&]S:71I;VYA;"(I"@D)"0E?<&]S:71I;VYA;'-?8V]U;G0]
+M)"@H7W!O<VET:6]N86QS7V-O=6YT("L@,2DI"@D)"0D[.PH)"65S86,*"0ES
+M:&EF=`H)9&]N90I]"@H*:&%N9&QE7W!A<W-E9%]A<F=S7V-O=6YT*"D*>PH)
+M;&]C86P@7W)E<75I<F5D7V%R9W-?<W1R:6YG/2(G:6YP=70G(@H)=&5S="`B
+M)'M?<&]S:71I;VYA;'-?8V]U;G1](B`M9V4@,2!\?"!?4%))3E1?2$5,4#UY
+M97,@9&EE(")&051!3"!%4E)/4CH@3F]T(&5N;W5G:"!P;W-I=&EO;F%L(&%R
+M9W5M96YT<R`M('=E(')E<75I<F4@870@;&5A<W0@,2`H;F%M96QY.B`D7W)E
+M<75I<F5D7V%R9W-?<W1R:6YG*2P@8G5T(&=O="!O;FQY("1[7W!O<VET:6]N
+M86QS7V-O=6YT?2XB(#$*?0H*"F%S<VEG;E]P;W-I=&EO;F%L7V%R9W,H*0I[
+M"@EL;V-A;"!?<&]S:71I;VYA;%]N86UE(%]S:&EF=%]F;W(])#$*"5]P;W-I
+M=&EO;F%L7VYA;65S/2)?87)G7VEN<'5T("(*"5]O=7)?87)G<STD*"@D>R-?
+M<&]S:71I;VYA;'-;0%U]("T@,2DI"@EF;W(@*"AI:2`](#`[(&EI(#P@7V]U
+M<E]A<F=S.R!I:2LK*2D*"61O"@D)7W!O<VET:6]N86Q?;F%M97,](B1?<&]S
+M:71I;VYA;%]N86UE<R!?87)G7VQE9G1O=F5R<ULD*"AI:2`K(#`I*5TB"@ED
+M;VYE"@H)<VAI9G0@(B1?<VAI9G1?9F]R(@H)9F]R(%]P;W-I=&EO;F%L7VYA
+M;64@:6X@)'M?<&]S:71I;VYA;%]N86UE<WT*"61O"@D)=&5S="`D(R`M9W0@
+M,"!\?"!B<F5A:PH)"65V86P@(B1?<&]S:71I;VYA;%]N86UE/5PD>S%](B!\
+M?"!D:64@(D5R<F]R(&1U<FEN9R!A<F=U;65N="!P87)S:6YG+"!P;W-S:6)L
+M>2!A;B!!<F=B87-H(&)U9RXB(#$*"0ES:&EF=`H)9&]N90I]"@IP87)S95]C
+M;VUM86YD;&EN92`B)$`B"FAA;F1L95]P87-S961?87)G<U]C;W5N=`IA<W-I
+M9VY?<&]S:71I;VYA;%]A<F=S(#$@(B1[7W!O<VET:6]N86QS6T!=?2(*"B,@
+M3U1(15(@4U151D8@1T5.15)!5$5$($)9($%R9V)A<V@*"B,C(R!%3D0@3T8@
+M0T]$12!'14Y%4D%4140@0ED@07)G8F%S:"`H<V]R=&]F*2`C(R,@72D*(R!;
+M(#PM+2!N965D960@8F5C875S92!O9B!!<F=B87-H"@H*(R!V=G8@(%!,04-%
+M(%E/55(@0T]$12!(15)%("!V=G8*"F-A<V4@(B0H=6YA;64@+6\I(B!I;@H@
+M("`@0WEG=VEN?$US>7,I"B`@("`@("`@4$%42#)724X](F-Y9W!A=&@@+6$@
+M+7<B"B`@("`@("`@4$%42#),3T-!3#TB8WEG<&%T:"`M82`M=2(*("`@("`@
+M("!254Y%6$4]"B`@("`@("`@.SL*("`@("HI"@D@("`@4$%42#)724X](G=I
+M;F5P871H("UW(@H)("`@(%!!5$@R3$]#04P](G=I;F5P871H("UU(@H)("`@
+M(%)53D5813UW:6YE"B`@("`@("`@6R`M>B`B)'M724Y%4%)%1DE8?2(@72`F
+M)B!D:64@(E=)3D504D5&25@@:7,@;F]T('-E="(@,0H@("`@("`@(%L@(B1[
+M5TE.14%20TA](B`A/2`B=VEN,S(B(%T@)B8@9&EE(")724Y%05)#2"!I<R!N
+M;W0@<V5T('1O("=W:6XS,B<B(#$*("`@("`@("!I9B!;("UN("(D>U]A<F=?
+M9FET=&5R<U]P871H?2(@73L@=&AE;@H@("`@("`@("`@("!724Y%4$%42#TB
+M)'M?87)G7V9I='1E<G-?<&%T:'T[)'M724Y%4$%42'TB"B`@("`@("`@9FD*
+M("`@("`@("`[.PIE<V%C"@I)3E!55%]$25(](B0H9&ER;F%M92`B)'M?87)G
+M7VEN<'5T?2(I(@I%1$E&7T9)3$4](B0H8F%S96YA;64@(B1[7V%R9U]I;G!U
+M='TB*2(*141)1E]0051(/2(D*"1[4$%42#)724Y]("(D>U]A<F=?:6YP=71]
+M(BDB"DI%1%]0051(/2(D*"1[4$%42#)724Y]("(D>TE.4%547T1)4GTO)'M%
+M1$E&7T9)3$4E+F5D:69]+FIE9"(I(@I*141?3%!!5$@](B0H)'M0051(,DQ/
+M0T%,?2`B)'M*141?4$%42'TB*2(*1DE47TQ0051(/2(D>TI%1%],4$%42"4N
+M:F5D?2YF:70B"@IR;2`M9B`B)'M&251?3%!!5$A](@I&251415)?15A%/2(D
+M*"1[4$%42#)724Y]("(D>U]A<F=?9FET=&5R<U]P871H?2]F:70D>U]A<F=?
+M9&5V:6-E+R];(3`M.5TO?2(I+F5X92(*1DE45$527T%21U,]*"D*1DE45$52
+M7T%21U,K/2@D>U)53D5817TI"D9)5%1%4E]!4D=3*STH)'M&251415)?15A%
+M?2D*1DE45$527T%21U,K/2@M:2`B)'M%1$E&7U!!5$A](BD*1DE45$527T%2
+M1U,K/2@M:69M="!E9&EF*0I&251415)?05)'4RL]*"UO("(D>TI%1%]0051(
+M?2(I"D9)5%1%4E]!4D=3*STH+6QI8B`B)'M?87)G7V9I='1E<G-?<&%T:'U<
+M7&%P<FEM+FQI8B(I(",@5&AI<R!I<R!A('=I;F1O=W,@<&%T:`I&251415)?
+M05)'4RL]*"UT96-H("(D>U]A<F=?9&5V:6-E?2(I"D9)5%1%4E]!4D=3*STH
+M+61E=FEC92`B)'M?87)G7W!A8VMA9V5](BD*1DE45$527T%21U,K/2@M='!D
+M("(D>U]A<F=?<W!E961](BD*1DE45$527T%21U,K/2@B)'M?87)G7VQE9G1O
+M=F5R<UM`77TB*0IE8VAO(")2=6YN:6YG.B`B("(D>T9)5%1%4E]!4D=36T!=
+M?2(*(B1[1DE45$527T%21U-;0%U](@I8251#3T1%/2(D/R(*:68@6R`B)'M8
+M251#3T1%?2(@(3T@)S`G(%T[('1H96X@97AI="`B)'M8251#3T1%?2([(&9I
+M"FEF(%L@(2`M9B`B)'M&251?3%!!5$A](B!=.R!T:&5N(&5X:70@,3L@9FD*
+M"F=R97`@(EX@("`B("(D>T9)5%],4$%42'TB"F5C:&\*"F5C:&\@(DQO9VEC
+M($%R<F%Y($)L;V-K("`@("`@($UA8W)O($-E;&QS("`@("!)+T\@4&EN<R`@
+M("`@("`@1F]L9&)A8VMS("`@("`@(%1O=&%L4%0@("`@("`@("!&86Y)3B`@
+M("`@("`@("`@0V%S8V%D97,B"F=R97`@(EY;02U(73HB("(D>T9)5%],4$%4
+M2'TB"F5C:&\*"F=R97`@(EY4;W1A;"(@("(D>T9)5%],4$%42'TB('P@<V5D
+M(")S+VEN<'5T('!I;G,@7'0O:6YP=70@<&EN<R\B('P@<V5D(")S+TEN<R!<
+M="]/=71S+R(*96-H;PH*9W)E<"`B7EPD1&5V:6-E(B`B)'M&251?3%!!5$A]
+M(@IE8VAO"@HC(%Y>7B`@5$5234E.051%(%E/55(@0T]$12!"149/4D4@5$A%
+M($)/5%1/32!!4D="05-(($U!4DM%4B`@7EY>"@HC(%T@/"TM(&YE961E9"!B
+296-A=7-E(&]F($%R9V)A<V@*
+`
+end
+SHAR_EOF
+  (set 20 26 06 01 09 50 55 'scripts/yosys-atf15xx-fitter'
+   eval "${shar_touch}") && \
+  chmod 0775 'scripts/yosys-atf15xx-fitter'
+if test $? -ne 0
+then ${echo} "restore of scripts/yosys-atf15xx-fitter failed"
+fi
+  if ${md5check}
+  then (
+       ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'scripts/yosys-atf15xx-fitter': 'MD5 check failed'
+       ) << \SHAR_EOF
+69113fe0986e6080525eacc15c39beac  scripts/yosys-atf15xx-fitter
+SHAR_EOF
+
+else
+test `LC_ALL=C wc -c < 'scripts/yosys-atf15xx-fitter'` -ne 6858 && \
+  ${echo} "restoration warning:  size of 'scripts/yosys-atf15xx-fitter' is not 6858"
+  fi
+fi
+# ============= scripts/bshell ==============
 if test -n "${keep_file}" && test -f 'scripts/bshell'
 then
 ${echo} "x - SKIPPING scripts/bshell (file already exists)"
@@ -1308,14 +1660,6 @@ test `LC_ALL=C wc -c < 'scripts/bshell'` -ne 977 && \
   fi
 fi
 # ============= scripts/bshell.bat ==============
-if test ! -d 'scripts'; then
-  mkdir 'scripts'
-if test $? -eq 0
-then ${echo} "x - created directory scripts."
-else ${echo} "x - failed to create directory scripts."
-     exit 1
-fi
-fi
 if test -n "${keep_file}" && test -f 'scripts/bshell.bat'
 then
 ${echo} "x - SKIPPING scripts/bshell.bat (file already exists)"
@@ -3746,7 +4090,7 @@ ${echo} "x - extracting libstdc++-v3/python/libstdcxx/__init__.py (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'libstdc++-v3/python/libstdcxx/__init__.py' &&
 X
 SHAR_EOF
-  (set 20 26 05 27 07 32 34 'libstdc++-v3/python/libstdcxx/__init__.py'
+  (set 20 26 06 02 08 29 46 'libstdc++-v3/python/libstdcxx/__init__.py'
    eval "${shar_touch}") && \
   chmod 0664 'libstdc++-v3/python/libstdcxx/__init__.py'
 if test $? -ne 0
@@ -3820,7 +4164,7 @@ X    if gdb_has_xmethods():
 X        from .xmethods import register_libstdcxx_xmethods
 X        register_libstdcxx_xmethods(obj)
 SHAR_EOF
-  (set 20 26 05 27 07 32 34 'libstdc++-v3/python/libstdcxx/v6/__init__.py'
+  (set 20 26 06 02 08 29 46 'libstdc++-v3/python/libstdcxx/v6/__init__.py'
    eval "${shar_touch}") && \
   chmod 0664 'libstdc++-v3/python/libstdcxx/v6/__init__.py'
 if test $? -ne 0
@@ -6828,7 +7172,7 @@ X
 X
 build_libstdcxx_dictionary()
 SHAR_EOF
-  (set 20 26 05 27 07 32 35 'libstdc++-v3/python/libstdcxx/v6/printers.py'
+  (set 20 26 06 02 08 29 47 'libstdc++-v3/python/libstdcxx/v6/printers.py'
    eval "${shar_touch}") && \
   chmod 0664 'libstdc++-v3/python/libstdcxx/v6/printers.py'
 if test $? -ne 0
@@ -7739,7 +8083,7 @@ X        locus, AssociativeContainerMethodsMatcher('unordered_multimap'))
 X    gdb.xmethod.register_xmethod_matcher(locus, UniquePtrMethodsMatcher())
 X    gdb.xmethod.register_xmethod_matcher(locus, SharedPtrMethodsMatcher())
 SHAR_EOF
-  (set 20 26 05 27 07 32 35 'libstdc++-v3/python/libstdcxx/v6/xmethods.py'
+  (set 20 26 06 02 08 29 48 'libstdc++-v3/python/libstdcxx/v6/xmethods.py'
    eval "${shar_touch}") && \
   chmod 0664 'libstdc++-v3/python/libstdcxx/v6/xmethods.py'
 if test $? -ne 0
@@ -8439,7 +8783,7 @@ else
 X  printf "$usage"
 fi
 SHAR_EOF
-  (set 20 26 05 27 07 32 36 'scripts/apt-cyg'
+  (set 20 26 06 02 08 29 48 'scripts/apt-cyg'
    eval "${shar_touch}") && \
   chmod 0775 'scripts/apt-cyg'
 if test $? -ne 0
@@ -8576,7 +8920,7 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the MIT license.
 SHAR_EOF
-  (set 20 26 05 27 07 32 36 'man/byzanz-helper.1'
+  (set 20 26 06 02 08 29 48 'man/byzanz-helper.1'
    eval "${shar_touch}") && \
   chmod 0664 'man/byzanz-helper.1'
 if test $? -ne 0
@@ -8706,7 +9050,7 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the GPL license.
 SHAR_EOF
-  (set 20 26 05 27 07 32 36 'man/codefmt.1'
+  (set 20 26 06 02 08 29 48 'man/codefmt.1'
    eval "${shar_touch}") && \
   chmod 0664 'man/codefmt.1'
 if test $? -ne 0
@@ -8833,7 +9177,7 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the GPL license.
 SHAR_EOF
-  (set 20 26 05 27 07 32 36 'man/codemv.1'
+  (set 20 26 06 02 08 29 48 'man/codemv.1'
    eval "${shar_touch}") && \
   chmod 0664 'man/codemv.1'
 if test $? -ne 0
@@ -8962,7 +9306,7 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the MIT license.
 SHAR_EOF
-  (set 20 26 05 27 07 32 36 'man/ffmpeg-helper.1'
+  (set 20 26 06 02 08 29 49 'man/ffmpeg-helper.1'
    eval "${shar_touch}") && \
   chmod 0664 'man/ffmpeg-helper.1'
 if test $? -ne 0
@@ -9086,7 +9430,7 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the MIT license.
 SHAR_EOF
-  (set 20 26 05 27 07 32 36 'man/hyper-v.1'
+  (set 20 26 06 02 08 29 49 'man/hyper-v.1'
    eval "${shar_touch}") && \
   chmod 0664 'man/hyper-v.1'
 if test $? -ne 0
@@ -9219,7 +9563,7 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the GPL license.
 SHAR_EOF
-  (set 20 26 05 27 07 32 37 'man/msvc-shell.1'
+  (set 20 26 06 02 08 29 49 'man/msvc-shell.1'
    eval "${shar_touch}") && \
   chmod 0664 'man/msvc-shell.1'
 if test $? -ne 0
@@ -9396,7 +9740,7 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the GPL license.
 SHAR_EOF
-  (set 20 26 05 27 07 32 37 'man/plgen.1'
+  (set 20 26 06 02 08 29 49 'man/plgen.1'
    eval "${shar_touch}") && \
   chmod 0664 'man/plgen.1'
 if test $? -ne 0
@@ -9550,7 +9894,7 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the MIT license.
 SHAR_EOF
-  (set 20 26 05 27 07 32 37 'man/sixel2tmux.1'
+  (set 20 26 06 02 08 29 49 'man/sixel2tmux.1'
    eval "${shar_touch}") && \
   chmod 0664 'man/sixel2tmux.1'
 if test $? -ne 0
@@ -9716,7 +10060,7 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the MIT license.
 SHAR_EOF
-  (set 20 26 05 27 07 32 37 'man/yank.1'
+  (set 20 26 06 02 08 29 49 'man/yank.1'
    eval "${shar_touch}") && \
   chmod 0664 'man/yank.1'
 if test $? -ne 0
@@ -9989,6 +10333,17 @@ fi
 #     gem install --user-install asciidoctor-mathematical
 #     gem install --user-install asciidoctor-diagram
 # fi
+
+# Yosys-Atf15xx
+mkdir -p "${PREFIX}/.local/share/yosys-atf15xx"
+if [ ! -f "${PREFIX}/.local/share/yosys-atf15xx/cells.lib" ]; then
+  curl -o "${PREFIX}/.local/share/yosys-atf15xx/cells.lib" \
+      'https://raw.githubusercontent.com/hoglet67/atf15xx_yosys/refs/heads/master/cells.lib'
+  curl -o "${PREFIX}/.local/share/yosys-atf15xx/techmap.v" \
+      'https://raw.githubusercontent.com/hoglet67/atf15xx_yosys/refs/heads/master/techmap.v'
+  ${INSTALL_X} scripts/yosys-atf15xx         "${PREFIX}/.local/bin"
+  ${INSTALL_X} scripts/yosys-atf15xx-fitter  "${PREFIX}/.local/bin"
+fi
 
 
 echo "Finished installing in '${PREFIX}'. Backup created in '${BACKUPDIR}'."

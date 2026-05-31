@@ -353,5 +353,16 @@ fi
 #     gem install --user-install asciidoctor-diagram
 # fi
 
+# Yosys-Atf15xx
+mkdir -p "${PREFIX}/.local/share/yosys-atf15xx"
+if [ ! -f "${PREFIX}/.local/share/yosys-atf15xx/cells.lib" ]; then
+  curl -o "${PREFIX}/.local/share/yosys-atf15xx/cells.lib" \
+      'https://raw.githubusercontent.com/hoglet67/atf15xx_yosys/refs/heads/master/cells.lib'
+  curl -o "${PREFIX}/.local/share/yosys-atf15xx/techmap.v" \
+      'https://raw.githubusercontent.com/hoglet67/atf15xx_yosys/refs/heads/master/techmap.v'
+  ${INSTALL_X} scripts/yosys-atf15xx         "${PREFIX}/.local/bin"
+  ${INSTALL_X} scripts/yosys-atf15xx-fitter  "${PREFIX}/.local/bin"
+fi
+
 
 echo "Finished installing in '${PREFIX}'. Backup created in '${BACKUPDIR}'."
