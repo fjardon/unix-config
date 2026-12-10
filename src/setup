@@ -108,57 +108,57 @@ cat <<'SETUP_SHAR_EOF'> setup.shar
 # To extract the files from this archive, save it to some FILE, remove
 # everything before the '#!/bin/sh' line above, then type 'sh FILE'.
 #
-lock_dir=_sh16062
-# Made on 2026-06-02 08:43 CEST by <ajensen@old-beaver>.
-# Source directory was '/home/ajensen/Documents/workspace/github/unix-config/src'.
+lock_dir=_sh00817
+# Made on 2026-12-10 08:54 CET by <frede@white-fang>.
+# Source directory was '/cygdrive/f/workspace/github/unix-config/src'.
 #
 # Existing files will *not* be overwritten, unless '-c' is specified.
 #
 # This shar contains:
 # length mode       name
 # ------ ---------- ------------------------------------------
-#    601 -rw-rw-r-- data/config.site
-#   2836 -rw-rw-r-- data/tmux-256color.tinfo
-#    486 -rw-rw-r-- dot/bash_profile
-#   3516 -rw-rw-r-- dot/bashrc
-#    219 -rw-rw-r-- dot/gdbinit
-#     89 -rw-rw-r-- dot/gemrc
-#   2601 -rw-rw-r-- dot/profile
-#    995 -rw-rw-r-- dot/tmux.conf
-#   1489 -rw-rw-r-- dot/vimrc
-#    340 -rw-rw-r-- dot/xprofile
-#    832 -rw-rw-r-- dot/Xresources
-#    832 -rw-rw-r-- dot/Xresources_user
-#   4076 -rw-rw-r-- dot/XWinrc
+#    601 -rwxrwx--- data/config.site
+#   2836 -rwxrwx--- data/tmux-256color.tinfo
+#    485 -rwxrwx--- dot/bash_profile
+#   3516 -rwxrw-r-- dot/bashrc
+#    212 -rwxrw-r-- dot/gdbinit
+#     89 -rwxrwx--- dot/gemrc
+#   1954 -rwxrwx--- dot/profile
+#    995 -rwxrwx--- dot/tmux.conf
+#   1489 -rwxrwx--- dot/vimrc
+#    340 -rwxrwx--- dot/xprofile
+#    832 -rwxrwx--- dot/Xresources
+#    832 -rwxrwx--- dot/Xresources_user
+#   4076 -rwxrwx--- dot/XWinrc
 #   5773 -rwxrwxr-x scripts/yosys-atf15xx
 #   6858 -rwxrwxr-x scripts/yosys-atf15xx-fitter
-#    977 -rw-rw-r-- scripts/bshell
-#    724 -rw-rw-r-- scripts/bshell.bat
-#   2541 -rw-rw-r-- scripts/byzanz-helper
-#   8094 -rw-rw-r-- scripts/codefmt
-#   4685 -rw-rw-r-- scripts/codemv
-#   3766 -rw-rw-r-- scripts/ffmpeg-helper
-#   1820 -rw-rw-r-- scripts/hyper-v
-#   8007 -rw-rw-r-- scripts/msvc-shell
-#  16939 -rw-rw-r-- scripts/plgen
-#    901 -rw-rw-r-- scripts/runcron
-#   3591 -rw-rw-r-- scripts/sixel2tmux
-#    332 -rw-rw-r-- scripts/uudecode.pl
-#   4128 -rw-rw-r-- scripts/yank
-#      1 -rw-rw-r-- libstdc++-v3/python/libstdcxx/__init__.py
-#   1149 -rw-rw-r-- libstdc++-v3/python/libstdcxx/v6/__init__.py
-# 110581 -rw-rw-r-- libstdc++-v3/python/libstdcxx/v6/printers.py
-#  28943 -rw-rw-r-- libstdc++-v3/python/libstdcxx/v6/xmethods.py
+#   1006 -rwxrwx--- scripts/bshell
+#    875 -rwxrwx--- scripts/bshell.bat
+#   2541 -rwxrwx--- scripts/byzanz-helper
+#   8094 -rwxrwx--- scripts/codefmt
+#   4685 -rwxrwx--- scripts/codemv
+#   3766 -rwxrwx--- scripts/ffmpeg-helper
+#   1820 -rwxrwx--- scripts/hyper-v
+#   8007 -rwxrw-r-- scripts/msvc-shell
+#  16939 -rwxrwx--- scripts/plgen
+#    901 -rwxrwx--- scripts/runcron
+#   3591 -rwxrwx--- scripts/sixel2tmux
+#    332 -rwxrwx--- scripts/uudecode.pl
+#   4128 -rwxrwx--- scripts/yank
+#      1 -rwxrw---- libstdc++-v3/python/libstdcxx/__init__.py
+#   1149 -rwxrw---- libstdc++-v3/python/libstdcxx/v6/__init__.py
+# 110581 -rwxrw---- libstdc++-v3/python/libstdcxx/v6/printers.py
+#  28943 -rwxrw---- libstdc++-v3/python/libstdcxx/v6/xmethods.py
 #  13765 -rwxrwxr-x scripts/apt-cyg
-#   3233 -rw-rw-r-- man/byzanz-helper.1
-#   2788 -rw-rw-r-- man/codefmt.1
-#   2846 -rw-rw-r-- man/codemv.1
-#   3189 -rw-rw-r-- man/ffmpeg-helper.1
-#   2645 -rw-rw-r-- man/hyper-v.1
-#   3404 -rw-rw-r-- man/msvc-shell.1
-#   4366 -rw-rw-r-- man/plgen.1
-#   3949 -rw-rw-r-- man/sixel2tmux.1
-#   4606 -rw-rw-r-- man/yank.1
+#   3315 -rwxrw---- man/byzanz-helper.1
+#   2875 -rwxrw---- man/codefmt.1
+#   2925 -rwxrw---- man/codemv.1
+#   3270 -rwxrw---- man/ffmpeg-helper.1
+#   2730 -rwxrw---- man/hyper-v.1
+#   3485 -rwxrw---- man/msvc-shell.1
+#   4449 -rwxrw---- man/plgen.1
+#   4048 -rwxrw---- man/sixel2tmux.1
+#   4689 -rwxrw---- man/yank.1
 #
 MD5SUM=${MD5SUM-md5sum}
 f=`${MD5SUM} --version | egrep '^md5sum .*(core|text)utils'`
@@ -291,9 +291,9 @@ X  fi
 fi
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'data/config.site'
+  (set 20 25 12 31 14 16 57 'data/config.site'
    eval "${shar_touch}") && \
-  chmod 0664 'data/config.site'
+  chmod 0770 'data/config.site'
 if test $? -ne 0
 then ${echo} "restore of data/config.site failed"
 fi
@@ -373,9 +373,9 @@ X        sgr0=\E[m\017, sitm=\E[3m, smacs=^N, smcup=\E[?1049h,
 X        smir=\E[4h, smkx=\E[?1h\E=, smso=\E[7m, smul=\E[4m,
 X        tbc=\E[3g, tsl=\E]0;,
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'data/tmux-256color.tinfo'
+  (set 20 25 12 31 14 16 57 'data/tmux-256color.tinfo'
    eval "${shar_touch}") && \
-  chmod 0664 'data/tmux-256color.tinfo'
+  chmod 0770 'data/tmux-256color.tinfo'
 if test $? -ne 0
 then ${echo} "restore of data/tmux-256color.tinfo failed"
 fi
@@ -409,7 +409,6 @@ ${echo} "x - extracting dot/bash_profile (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'dot/bash_profile' &&
 # .bash_profile executed by bash(1) for login shells.
 export BASH_PROFILE_LOADED=yes
-X
 X. ~/.profile
 X
 if [ -d ~/.local/etc/profile.d ]; then
@@ -429,9 +428,9 @@ if [ -f ~/.bashrc ]; then
 X    . ~/.bashrc
 fi
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'dot/bash_profile'
+  (set 20 26 12 10 08 54 07 'dot/bash_profile'
    eval "${shar_touch}") && \
-  chmod 0664 'dot/bash_profile'
+  chmod 0770 'dot/bash_profile'
 if test $? -ne 0
 then ${echo} "restore of dot/bash_profile failed"
 fi
@@ -439,12 +438,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'dot/bash_profile': 'MD5 check failed'
        ) << \SHAR_EOF
-bb556884f61d24976ee7f53a805a0720  dot/bash_profile
+ddcdf440b9a2375aa0bef3f1d437779d  dot/bash_profile
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'dot/bash_profile'` -ne 486 && \
-  ${echo} "restoration warning:  size of 'dot/bash_profile' is not 486"
+test `LC_ALL=C wc -c < 'dot/bash_profile'` -ne 485 && \
+  ${echo} "restoration warning:  size of 'dot/bash_profile' is not 485"
   fi
 fi
 # ============= dot/bashrc ==============
@@ -584,9 +583,9 @@ X    ssh-agent > ~/.ssh/ssh-agent.pid 2> /dev/null
 X    source ~/.ssh/ssh-agent.pid > /dev/null 2>&1
 fi
 SHAR_EOF
-  (set 20 26 05 26 10 46 26 'dot/bashrc'
+  (set 20 26 12 10 08 54 07 'dot/bashrc'
    eval "${shar_touch}") && \
-  chmod 0664 'dot/bashrc'
+  chmod 0764 'dot/bashrc'
 if test $? -ne 0
 then ${echo} "restore of dot/bashrc failed"
 fi
@@ -611,17 +610,17 @@ else
 ${echo} "x - extracting dot/gdbinit (text)"
   sed 's/^X//' << 'SHAR_EOF' | uudecode &&
 begin 600 dot/gdbinit
-M<'ET:&]N#0II;7!O<G0@<WES#0IF<F]M(&]S+G!A=&@@:6UP;W)T(&5X<&%N
-M9'5S97(-"G-Y<RYP871H+FEN<V5R="@P+"!E>'!A;F1U<V5R*"=^)RDK)R\N
-M;&]C86PO<VAA<F4O9V1B+W!Y=&AO;B<I#0IF<F]M(&QI8G-T9&-X>"YV-BYP
-M<FEN=&5R<R!I;7!O<G0@<F5G:7-T97)?;&EB<W1D8WAX7W!R:6YT97)S#0IR
-G96=I<W1E<E]L:6)S=&1C>'A?<')I;G1E<G,H3F]N92D-"F5N9`T*
+M<'ET:&]N"FEM<&]R="!S>7,*9G)O;2!O<RYP871H(&EM<&]R="!E>'!A;F1U
+M<V5R"G-Y<RYP871H+FEN<V5R="@P+"!E>'!A;F1U<V5R*"=^)RDK)R\N;&]C
+M86PO<VAA<F4O9V1B+W!Y=&AO;B<I"F9R;VT@;&EB<W1D8WAX+G8V+G!R:6YT
+M97)S(&EM<&]R="!R96=I<W1E<E]L:6)S=&1C>'A?<')I;G1E<G,*<F5G:7-T
+@97)?;&EB<W1D8WAX7W!R:6YT97)S*$YO;F4I"F5N9`II
 `
 end
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'dot/gdbinit'
+  (set 20 26 12 10 08 54 07 'dot/gdbinit'
    eval "${shar_touch}") && \
-  chmod 0664 'dot/gdbinit'
+  chmod 0764 'dot/gdbinit'
 if test $? -ne 0
 then ${echo} "restore of dot/gdbinit failed"
 fi
@@ -629,12 +628,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'dot/gdbinit': 'MD5 check failed'
        ) << \SHAR_EOF
-6d063d98b45c6331d339db74cf46ef62  dot/gdbinit
+d4547d499042a4665a9dc2ff2824c8e4  dot/gdbinit
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'dot/gdbinit'` -ne 219 && \
-  ${echo} "restoration warning:  size of 'dot/gdbinit' is not 219"
+test `LC_ALL=C wc -c < 'dot/gdbinit'` -ne 212 && \
+  ${echo} "restoration warning:  size of 'dot/gdbinit' is not 212"
   fi
 fi
 # ============= dot/gemrc ==============
@@ -649,9 +648,9 @@ gem: --user-install --bindir ~/.local/bin
 install: --user-install --bindir ~/.local/bin
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'dot/gemrc'
+  (set 20 26 12 10 08 54 07 'dot/gemrc'
    eval "${shar_touch}") && \
-  chmod 0664 'dot/gemrc'
+  chmod 0770 'dot/gemrc'
 if test $? -ne 0
 then ${echo} "restore of dot/gemrc failed"
 fi
@@ -676,25 +675,6 @@ else
 ${echo} "x - extracting dot/profile (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'dot/profile' &&
 # .profile executed by sh(1) for login shells.
-if [ "$(uname -o)" = "Msys" ]; then
-X    PATH="${PATH//\/cygdrive\///}"
-X    SYSTEM_PATH="${SYSTEM_PATH//\/cygdrive\///}"
-fi
-X
-# Save system paths the first time
-if [ -z "${SYSTEM_PATH}" ] ; then
-X    export SYSTEM_PATH="${PATH}"
-X    export SYSTEM_LD_LIBRARY_PATH="${LD_LIBRARY_PATH}"
-X    export SYSTEM_MANPATH="${MANPATH}"
-X    export SYSTEM_PERL5LIB="${PERL5LIB}"
-X    export SYSTEM_PKG_CONFIG_PATH="${PKG_CONFIG_PATH}"
-else
-X    export PATH="${SYSTEM_PATH}"
-X    export LD_LIBRARY_PATH="${SYSTEM_LD_LIBRARY_PATH}"
-X    export MANPATH="${SYSTEM_MANPATH}"
-X    export PERL5LIB="${SYSTEM_PERL5LIB}"
-X    export PKG_CONFIG_PATH="${SYSTEM_PKG_CONFIG_PATH}"
-fi
 X
 if [ -f ~/.path_dirs ]; then
 X    while read -r xtrad || [ -n "${xtrad}" ];
@@ -761,9 +741,9 @@ X        . "${profile_script}"
 X    done
 fi
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'dot/profile'
+  (set 20 26 12 10 08 54 07 'dot/profile'
    eval "${shar_touch}") && \
-  chmod 0664 'dot/profile'
+  chmod 0770 'dot/profile'
 if test $? -ne 0
 then ${echo} "restore of dot/profile failed"
 fi
@@ -771,12 +751,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'dot/profile': 'MD5 check failed'
        ) << \SHAR_EOF
-3e9104ba1a64e0f7c50243a378125e78  dot/profile
+e1e961ab64b39f0c809d9d2c7b4ad633  dot/profile
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'dot/profile'` -ne 2601 && \
-  ${echo} "restoration warning:  size of 'dot/profile' is not 2601"
+test `LC_ALL=C wc -c < 'dot/profile'` -ne 1954 && \
+  ${echo} "restoration warning:  size of 'dot/profile' is not 1954"
   fi
 fi
 # ============= dot/tmux.conf ==============
@@ -818,9 +798,9 @@ set -g monitor-activity on
 set -g visual-activity off
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'dot/tmux.conf'
+  (set 20 26 12 10 08 54 07 'dot/tmux.conf'
    eval "${shar_touch}") && \
-  chmod 0664 'dot/tmux.conf'
+  chmod 0770 'dot/tmux.conf'
 if test $? -ne 0
 then ${echo} "restore of dot/tmux.conf failed"
 fi
@@ -908,9 +888,9 @@ endif
 X
 hi Terminal ctermbg=black ctermfg=white
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'dot/vimrc'
+  (set 20 26 12 10 08 54 07 'dot/vimrc'
    eval "${shar_touch}") && \
-  chmod 0664 'dot/vimrc'
+  chmod 0770 'dot/vimrc'
 if test $? -ne 0
 then ${echo} "restore of dot/vimrc failed"
 fi
@@ -944,9 +924,9 @@ X
 [ -f ~/.Xresources ] && xrdb -merge ~/.Xresources
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'dot/xprofile'
+  (set 20 26 12 10 08 54 07 'dot/xprofile'
    eval "${shar_touch}") && \
-  chmod 0664 'dot/xprofile'
+  chmod 0770 'dot/xprofile'
 if test $? -ne 0
 then ${echo} "restore of dot/xprofile failed"
 fi
@@ -998,9 +978,9 @@ XXTerm*decTerminalID: vt340
 XXTerm*numColorRegisters: 256
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'dot/Xresources'
+  (set 20 26 12 10 08 54 07 'dot/Xresources'
    eval "${shar_touch}") && \
-  chmod 0664 'dot/Xresources'
+  chmod 0770 'dot/Xresources'
 if test $? -ne 0
 then ${echo} "restore of dot/Xresources failed"
 fi
@@ -1053,9 +1033,9 @@ XXTerm*toolBar: false
 XXTerm*utf8: 2
 XXTerm*visualBell: true
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'dot/Xresources_user'
+  (set 20 26 12 10 08 54 07 'dot/Xresources_user'
    eval "${shar_touch}") && \
-  chmod 0664 'dot/Xresources_user'
+  chmod 0770 'dot/Xresources_user'
 if test $? -ne 0
 then ${echo} "restore of dot/Xresources_user failed"
 fi
@@ -1219,9 +1199,9 @@ X
 DEBUG "Done parsing the configuration file..."
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'dot/XWinrc'
+  (set 20 26 12 10 08 54 07 'dot/XWinrc'
    eval "${shar_touch}") && \
-  chmod 0664 'dot/XWinrc'
+  chmod 0770 'dot/XWinrc'
 if test $? -ne 0
 then ${echo} "restore of dot/XWinrc failed"
 fi
@@ -1386,7 +1366,7 @@ M3TT@05)'0D%32"!-05)+15(@(%Y>7@H*(R!=(#PM+2!N965D960@8F5C875S
 `
 end
 SHAR_EOF
-  (set 20 26 06 02 08 43 20 'scripts/yosys-atf15xx'
+  (set 20 26 12 10 08 54 01 'scripts/yosys-atf15xx'
    eval "${shar_touch}") && \
   chmod 0775 'scripts/yosys-atf15xx'
 if test $? -ne 0
@@ -1577,7 +1557,7 @@ M($)/5%1/32!!4D="05-(($U!4DM%4B`@7EY>"@HC(%T@/"TM(&YE961E9"!B
 `
 end
 SHAR_EOF
-  (set 20 26 06 01 09 50 55 'scripts/yosys-atf15xx-fitter'
+  (set 20 26 12 10 08 54 01 'scripts/yosys-atf15xx-fitter'
    eval "${shar_touch}") && \
   chmod 0775 'scripts/yosys-atf15xx-fitter'
 if test $? -ne 0
@@ -1616,15 +1596,10 @@ X    fi
 X    exit 0
 fi
 X
-if [ -n "${SYSTEM_PATH}" ]; then
-X    echo "Reloading PATH"
-X    export PATH="${SYSTEM_PATH}"
-fi
-X
+MSYS_CLEAN_PATH="$(echo "${PATH}" | tr ':' '\n' | grep -E  '^/cygdrive/' | tr '\n' ':' | sed -E -e 's/:+$//g')"
 X
 if [ "--git-bash" = "${arg}" ]; then
 X    unset BASH_PROFILE_LOADED
-X    SYSTEM_PATH="${SYSTEM_PATH//\/cygdrive\///}"
 X    BINDIR="$(cygpath -u "${PROGRAMFILES}\Git\bin")"
 X    "${BINDIR}/bash" -l -i
 elif [ "--ucrt64" = "${arg}" ]; then
@@ -1633,17 +1608,18 @@ X        MSYS_HOME="C:\\msys64"
 X        echo "MSYS_HOME not defined. Using default: '${MSYS_HOME}'"
 X    fi
 X    unset BASH_PROFILE_LOADED
-X    SYSTEM_PATH="${SYSTEM_PATH//\/cygdrive\///}"
-X    BINDIR="$(cygpath -u "${MSYS_HOME}/usr/bin")"
-X    export MSYSTEM=UCRT64
-X    export MSYS2_PATH_TYPE=inherit
-X    "${BINDIR}/bash" -l -i
+X    BINDIR="$(cygpath -u "${MSYS_HOME}")"
+X    PATH="${MSYS_CLEAN_PATH}"
+X    "${BINDIR}/msys2_shell.cmd" -defterm -no-start -ucrt64 -use-full-path
+X    # export MSYSTEM=UCRT64
+X    # export MSYS2_PATH_TYPE=original
+X    # "${BINDIR}/usr/bin/bash" -l -i
 fi
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/bshell'
+  (set 20 26 12 10 08 54 01 'scripts/bshell'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/bshell'
+  chmod 0770 'scripts/bshell'
 if test $? -ne 0
 then ${echo} "restore of scripts/bshell failed"
 fi
@@ -1651,12 +1627,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'scripts/bshell': 'MD5 check failed'
        ) << \SHAR_EOF
-d2c0724c4e3b993f86926bdb0d0c26a3  scripts/bshell
+c862cd4ee67c9152a52a4be78b75d6a4  scripts/bshell
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'scripts/bshell'` -ne 977 && \
-  ${echo} "restoration warning:  size of 'scripts/bshell' is not 977"
+test `LC_ALL=C wc -c < 'scripts/bshell'` -ne 1006 && \
+  ${echo} "restoration warning:  size of 'scripts/bshell' is not 1006"
   fi
 fi
 # ============= scripts/bshell.bat ==============
@@ -1690,9 +1666,13 @@ X
 goto:end
 X
 :runUcrt64
-set MSYSTEM=UCRT64
-set MSYS2_PATH_TYPE=inherit
-"C:\msys64\usr\bin\bash" -l -i
+rem set MSYSTEM=UCRT64
+rem set MSYS2_PATH_TYPE=inherit
+rem set MSYS2_PATH_TYPE=original
+rem "C:\msys64\usr\bin\bash" -l -i
+rem set SYSTEM_PATH=
+rem set SYSTEM_PATH=%PATH%
+msys2_shell.cmd -ucrt64 -defterm -no-start -use-full-path
 goto:end
 X
 :printHelp
@@ -1713,9 +1693,9 @@ X
 :end
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/bshell.bat'
+  (set 20 26 12 10 08 54 01 'scripts/bshell.bat'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/bshell.bat'
+  chmod 0770 'scripts/bshell.bat'
 if test $? -ne 0
 then ${echo} "restore of scripts/bshell.bat failed"
 fi
@@ -1723,12 +1703,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'scripts/bshell.bat': 'MD5 check failed'
        ) << \SHAR_EOF
-42f129b116ccfbe9f581ab43c7d7f58c  scripts/bshell.bat
+aade9eb829038df0d066a099419a50ce  scripts/bshell.bat
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'scripts/bshell.bat'` -ne 724 && \
-  ${echo} "restoration warning:  size of 'scripts/bshell.bat' is not 724"
+test `LC_ALL=C wc -c < 'scripts/bshell.bat'` -ne 875 && \
+  ${echo} "restoration warning:  size of 'scripts/bshell.bat' is not 875"
   fi
 fi
 # ============= scripts/byzanz-helper ==============
@@ -1847,9 +1827,9 @@ it under the MIT license.
 X
 =cut
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/byzanz-helper'
+  (set 20 26 12 10 08 54 01 'scripts/byzanz-helper'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/byzanz-helper'
+  chmod 0770 'scripts/byzanz-helper'
 if test $? -ne 0
 then ${echo} "restore of scripts/byzanz-helper failed"
 fi
@@ -2134,9 +2114,9 @@ X
 =cut
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/codefmt'
+  (set 20 26 12 10 08 54 01 'scripts/codefmt'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/codefmt'
+  chmod 0770 'scripts/codefmt'
 if test $? -ne 0
 then ${echo} "restore of scripts/codefmt failed"
 fi
@@ -2303,9 +2283,9 @@ X
 =cut
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/codemv'
+  (set 20 26 12 10 08 54 01 'scripts/codemv'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/codemv'
+  chmod 0770 'scripts/codemv'
 if test $? -ne 0
 then ${echo} "restore of scripts/codemv failed"
 fi
@@ -2478,9 +2458,9 @@ it under the MIT license.
 X
 =cut
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/ffmpeg-helper'
+  (set 20 26 12 10 08 54 01 'scripts/ffmpeg-helper'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/ffmpeg-helper'
+  chmod 0770 'scripts/ffmpeg-helper'
 if test $? -ne 0
 then ${echo} "restore of scripts/ffmpeg-helper failed"
 fi
@@ -2596,9 +2576,9 @@ X
 =cut
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/hyper-v'
+  (set 20 26 12 10 08 54 01 'scripts/hyper-v'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/hyper-v'
+  chmod 0770 'scripts/hyper-v'
 if test $? -ne 0
 then ${echo} "restore of scripts/hyper-v failed"
 fi
@@ -2874,9 +2854,9 @@ X
 =cut
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/msvc-shell'
+  (set 20 26 12 10 08 54 01 'scripts/msvc-shell'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/msvc-shell'
+  chmod 0764 'scripts/msvc-shell'
 if test $? -ne 0
 then ${echo} "restore of scripts/msvc-shell failed"
 fi
@@ -3539,9 +3519,9 @@ X
 =cut
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/plgen'
+  (set 20 26 12 10 08 54 01 'scripts/plgen'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/plgen'
+  chmod 0770 'scripts/plgen'
 if test $? -ne 0
 then ${echo} "restore of scripts/plgen failed"
 fi
@@ -3613,9 +3593,9 @@ done
 X
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/runcron'
+  (set 20 26 12 10 08 54 01 'scripts/runcron'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/runcron'
+  chmod 0770 'scripts/runcron'
 if test $? -ne 0
 then ${echo} "restore of scripts/runcron failed"
 fi
@@ -3797,9 +3777,9 @@ X
 =cut
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/sixel2tmux'
+  (set 20 26 12 10 08 54 01 'scripts/sixel2tmux'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/sixel2tmux'
+  chmod 0770 'scripts/sixel2tmux'
 if test $? -ne 0
 then ${echo} "restore of scripts/sixel2tmux failed"
 fi
@@ -3839,9 +3819,9 @@ X    print $fh $out;
 close($fh);
 chmod $mode, $filename;
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/uudecode.pl'
+  (set 20 26 12 10 08 54 01 'scripts/uudecode.pl'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/uudecode.pl'
+  chmod 0770 'scripts/uudecode.pl'
 if test $? -ne 0
 then ${echo} "restore of scripts/uudecode.pl failed"
 fi
@@ -4038,9 +4018,9 @@ X
 =cut
 X
 SHAR_EOF
-  (set 20 26 05 25 08 33 50 'scripts/yank'
+  (set 20 26 12 10 08 54 01 'scripts/yank'
    eval "${shar_touch}") && \
-  chmod 0664 'scripts/yank'
+  chmod 0770 'scripts/yank'
 if test $? -ne 0
 then ${echo} "restore of scripts/yank failed"
 fi
@@ -4090,9 +4070,9 @@ ${echo} "x - extracting libstdc++-v3/python/libstdcxx/__init__.py (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'libstdc++-v3/python/libstdcxx/__init__.py' &&
 X
 SHAR_EOF
-  (set 20 26 06 02 08 29 46 'libstdc++-v3/python/libstdcxx/__init__.py'
+  (set 20 26 12 10 08 54 44 'libstdc++-v3/python/libstdcxx/__init__.py'
    eval "${shar_touch}") && \
-  chmod 0664 'libstdc++-v3/python/libstdcxx/__init__.py'
+  chmod 0760 'libstdc++-v3/python/libstdcxx/__init__.py'
 if test $? -ne 0
 then ${echo} "restore of libstdc++-v3/python/libstdcxx/__init__.py failed"
 fi
@@ -4164,9 +4144,9 @@ X    if gdb_has_xmethods():
 X        from .xmethods import register_libstdcxx_xmethods
 X        register_libstdcxx_xmethods(obj)
 SHAR_EOF
-  (set 20 26 06 02 08 29 46 'libstdc++-v3/python/libstdcxx/v6/__init__.py'
+  (set 20 26 12 10 08 54 45 'libstdc++-v3/python/libstdcxx/v6/__init__.py'
    eval "${shar_touch}") && \
-  chmod 0664 'libstdc++-v3/python/libstdcxx/v6/__init__.py'
+  chmod 0760 'libstdc++-v3/python/libstdcxx/v6/__init__.py'
 if test $? -ne 0
 then ${echo} "restore of libstdc++-v3/python/libstdcxx/v6/__init__.py failed"
 fi
@@ -7172,9 +7152,9 @@ X
 X
 build_libstdcxx_dictionary()
 SHAR_EOF
-  (set 20 26 06 02 08 29 47 'libstdc++-v3/python/libstdcxx/v6/printers.py'
+  (set 20 26 12 10 08 54 45 'libstdc++-v3/python/libstdcxx/v6/printers.py'
    eval "${shar_touch}") && \
-  chmod 0664 'libstdc++-v3/python/libstdcxx/v6/printers.py'
+  chmod 0760 'libstdc++-v3/python/libstdcxx/v6/printers.py'
 if test $? -ne 0
 then ${echo} "restore of libstdc++-v3/python/libstdcxx/v6/printers.py failed"
 fi
@@ -8083,9 +8063,9 @@ X        locus, AssociativeContainerMethodsMatcher('unordered_multimap'))
 X    gdb.xmethod.register_xmethod_matcher(locus, UniquePtrMethodsMatcher())
 X    gdb.xmethod.register_xmethod_matcher(locus, SharedPtrMethodsMatcher())
 SHAR_EOF
-  (set 20 26 06 02 08 29 48 'libstdc++-v3/python/libstdcxx/v6/xmethods.py'
+  (set 20 26 12 10 08 54 46 'libstdc++-v3/python/libstdcxx/v6/xmethods.py'
    eval "${shar_touch}") && \
-  chmod 0664 'libstdc++-v3/python/libstdcxx/v6/xmethods.py'
+  chmod 0760 'libstdc++-v3/python/libstdcxx/v6/xmethods.py'
 if test $? -ne 0
 then ${echo} "restore of libstdc++-v3/python/libstdcxx/v6/xmethods.py failed"
 fi
@@ -8783,7 +8763,7 @@ else
 X  printf "$usage"
 fi
 SHAR_EOF
-  (set 20 26 06 02 08 29 48 'scripts/apt-cyg'
+  (set 20 26 12 10 08 54 46 'scripts/apt-cyg'
    eval "${shar_touch}") && \
   chmod 0775 'scripts/apt-cyg'
 if test $? -ne 0
@@ -8818,7 +8798,7 @@ else
 ${echo} "x - extracting man/byzanz-helper.1 (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'man/byzanz-helper.1' &&
 X.\" -*- mode: troff; coding: utf-8 -*-
-X.\" Automatically generated by Pod::Man 5.0102 (Pod::Simple 3.45)
+X.\" Automatically generated by Pod::Man v6.0.2 (Pod::Simple 3.48)
 X.\"
 X.\" Standard preamble:
 X.\" ========================================================================
@@ -8871,10 +8851,13 @@ X.        \}
 X.    \}
 X.\}
 X.rr rF
+X.\"
+X.\" Required to disable full justification in groff 1.23.0.
+X.if n .ds AD l
 X.\" ========================================================================
 X.\"
 X.IX Title "BYZANZ-HELPER 1"
-X.TH BYZANZ-HELPER 1 2026-05-25 github.com/fjardon/unix-config "FJ Unix Config Commands"
+X.TH BYZANZ-HELPER 1 2026-12-10 github.com/fjardon/unix-config "FJ Unix Config Commands"
 X.\" For nroff, turn off justification.  Always turn off hyphenation; it makes
 X.\" way too many mistakes in technical documents.
 X.if n .ad l
@@ -8883,12 +8866,12 @@ X.SH NAME
 byzanz\-helper \- Helper script to record an X\-Window with byzanz\-record
 X.SH SYNOPSIS
 X.IX Header "SYNOPSIS"
-\&\fBbyzanz-helper\fR \fB\-h\fR|\fB\-\-help\fR
+\&\fBbyzanz\-helper\fR \fB\-h\fR|\fB\-\-help\fR
 X.PP
-\&\fBbyzanz-helper\fR [\fBOPTIONS\fR] \fB\-o\fR \fIFILE\fR
+\&\fBbyzanz\-helper\fR [\fBOPTIONS\fR] \fB\-o\fR \fIFILE\fR
 X.SH DESCRIPTION
 X.IX Header "DESCRIPTION"
-This tool helps record a specific \fBX11\fR window using \fBbyzanz-record\fR. When
+This tool helps record a specific \fBX11\fR window using \fBbyzanz\-record\fR. When
 run, the script will ask the user to pick the desired X\-Window using the mouse.
 The recording will then start for the specified duration.
 X.PP
@@ -8920,9 +8903,9 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the MIT license.
 SHAR_EOF
-  (set 20 26 06 02 08 29 48 'man/byzanz-helper.1'
+  (set 20 26 12 10 08 54 46 'man/byzanz-helper.1'
    eval "${shar_touch}") && \
-  chmod 0664 'man/byzanz-helper.1'
+  chmod 0760 'man/byzanz-helper.1'
 if test $? -ne 0
 then ${echo} "restore of man/byzanz-helper.1 failed"
 fi
@@ -8930,12 +8913,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'man/byzanz-helper.1': 'MD5 check failed'
        ) << \SHAR_EOF
-b69c45bb9557fc995fcae89e875e4fc6  man/byzanz-helper.1
+189f58db90a55499bf98ddde9ca7ee67  man/byzanz-helper.1
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'man/byzanz-helper.1'` -ne 3233 && \
-  ${echo} "restoration warning:  size of 'man/byzanz-helper.1' is not 3233"
+test `LC_ALL=C wc -c < 'man/byzanz-helper.1'` -ne 3315 && \
+  ${echo} "restoration warning:  size of 'man/byzanz-helper.1' is not 3315"
   fi
 fi
 # ============= man/codefmt.1 ==============
@@ -8955,7 +8938,7 @@ else
 ${echo} "x - extracting man/codefmt.1 (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'man/codefmt.1' &&
 X.\" -*- mode: troff; coding: utf-8 -*-
-X.\" Automatically generated by Pod::Man 5.0102 (Pod::Simple 3.45)
+X.\" Automatically generated by Pod::Man v6.0.2 (Pod::Simple 3.48)
 X.\"
 X.\" Standard preamble:
 X.\" ========================================================================
@@ -9008,10 +8991,13 @@ X.        \}
 X.    \}
 X.\}
 X.rr rF
+X.\"
+X.\" Required to disable full justification in groff 1.23.0.
+X.if n .ds AD l
 X.\" ========================================================================
 X.\"
 X.IX Title "CODEFMT 1"
-X.TH CODEFMT 1 2026-05-25 github.com/fjardon/unix-config "FJ Unix Config Commands"
+X.TH CODEFMT 1 2026-12-10 github.com/fjardon/unix-config "FJ Unix Config Commands"
 X.\" For nroff, turn off justification.  Always turn off hyphenation; it makes
 X.\" way too many mistakes in technical documents.
 X.if n .ad l
@@ -9031,12 +9017,12 @@ X.IX Header "OPTIONS"
 X.IP \fB\-h\fR|\fB\-\-help\fR 4
 X.IX Item "-h|--help"
 Print the usage, help and version information for this program and exit.
-X.IP "\fB\-e\fR \fIEOL-SEPARATOR\fR|\fB\-\-eol\fR=\fIEOL-SEPARATOR\fR" 4
+X.IP "\fB\-e\fR \fIEOL\-SEPARATOR\fR|\fB\-\-eol\fR=\fIEOL\-SEPARATOR\fR" 4
 X.IX Item "-e EOL-SEPARATOR|--eol=EOL-SEPARATOR"
-Sets the end-of-line separator. Default value is: \f(CW\*(C` \e\e\*(C'\fR.
-X.IP "\fB\-s\fR \fICOLUMN-SEPARATOR\fR|\fB\-\-separator\fR=\fICOLUMN-SEPARATOR\fR" 4
+Sets the end\-of\-line separator. Default value is: \f(CW\*(C` \e\e\*(C'\fR.
+X.IP "\fB\-s\fR \fICOLUMN\-SEPARATOR\fR|\fB\-\-separator\fR=\fICOLUMN\-SEPARATOR\fR" 4
 X.IX Item "-s COLUMN-SEPARATOR|--separator=COLUMN-SEPARATOR"
-Sets the end-of-line separator. Default value is: \f(CW\*(C` \*(C'\fR.
+Sets the end\-of\-line separator. Default value is: \f(CW\*(C` \*(C'\fR.
 X.SH "SEE ALSO"
 X.IX Header "SEE ALSO"
 \&\fBfmt\fR\|(1), \fBcolumn\fR\|(1), \fBcodemv\fR\|(1)
@@ -9050,9 +9036,9 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the GPL license.
 SHAR_EOF
-  (set 20 26 06 02 08 29 48 'man/codefmt.1'
+  (set 20 26 12 10 08 54 46 'man/codefmt.1'
    eval "${shar_touch}") && \
-  chmod 0664 'man/codefmt.1'
+  chmod 0760 'man/codefmt.1'
 if test $? -ne 0
 then ${echo} "restore of man/codefmt.1 failed"
 fi
@@ -9060,12 +9046,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'man/codefmt.1': 'MD5 check failed'
        ) << \SHAR_EOF
-066f349a156b9c6e76f4f8b7d91c2ff6  man/codefmt.1
+d6cbbb4a97bc77fcaef881b2a5200367  man/codefmt.1
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'man/codefmt.1'` -ne 2788 && \
-  ${echo} "restoration warning:  size of 'man/codefmt.1' is not 2788"
+test `LC_ALL=C wc -c < 'man/codefmt.1'` -ne 2875 && \
+  ${echo} "restoration warning:  size of 'man/codefmt.1' is not 2875"
   fi
 fi
 # ============= man/codemv.1 ==============
@@ -9077,7 +9063,7 @@ else
 ${echo} "x - extracting man/codemv.1 (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'man/codemv.1' &&
 X.\" -*- mode: troff; coding: utf-8 -*-
-X.\" Automatically generated by Pod::Man 5.0102 (Pod::Simple 3.45)
+X.\" Automatically generated by Pod::Man v6.0.2 (Pod::Simple 3.48)
 X.\"
 X.\" Standard preamble:
 X.\" ========================================================================
@@ -9130,10 +9116,13 @@ X.        \}
 X.    \}
 X.\}
 X.rr rF
+X.\"
+X.\" Required to disable full justification in groff 1.23.0.
+X.if n .ds AD l
 X.\" ========================================================================
 X.\"
 X.IX Title "CODEMV 1"
-X.TH CODEMV 1 2026-05-25 github.com/fjardon/unix-config "FJ Unix Config Commands"
+X.TH CODEMV 1 2026-12-10 github.com/fjardon/unix-config "FJ Unix Config Commands"
 X.\" For nroff, turn off justification.  Always turn off hyphenation; it makes
 X.\" way too many mistakes in technical documents.
 X.if n .ad l
@@ -9177,9 +9166,9 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the GPL license.
 SHAR_EOF
-  (set 20 26 06 02 08 29 48 'man/codemv.1'
+  (set 20 26 12 10 08 54 47 'man/codemv.1'
    eval "${shar_touch}") && \
-  chmod 0664 'man/codemv.1'
+  chmod 0760 'man/codemv.1'
 if test $? -ne 0
 then ${echo} "restore of man/codemv.1 failed"
 fi
@@ -9187,12 +9176,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'man/codemv.1': 'MD5 check failed'
        ) << \SHAR_EOF
-acd3f48110f2133ab86b771b248785cd  man/codemv.1
+edf80e20d019ec77e129d78a58b3c604  man/codemv.1
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'man/codemv.1'` -ne 2846 && \
-  ${echo} "restoration warning:  size of 'man/codemv.1' is not 2846"
+test `LC_ALL=C wc -c < 'man/codemv.1'` -ne 2925 && \
+  ${echo} "restoration warning:  size of 'man/codemv.1' is not 2925"
   fi
 fi
 # ============= man/ffmpeg-helper.1 ==============
@@ -9204,7 +9193,7 @@ else
 ${echo} "x - extracting man/ffmpeg-helper.1 (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'man/ffmpeg-helper.1' &&
 X.\" -*- mode: troff; coding: utf-8 -*-
-X.\" Automatically generated by Pod::Man 5.0102 (Pod::Simple 3.45)
+X.\" Automatically generated by Pod::Man v6.0.2 (Pod::Simple 3.48)
 X.\"
 X.\" Standard preamble:
 X.\" ========================================================================
@@ -9257,10 +9246,13 @@ X.        \}
 X.    \}
 X.\}
 X.rr rF
+X.\"
+X.\" Required to disable full justification in groff 1.23.0.
+X.if n .ds AD l
 X.\" ========================================================================
 X.\"
 X.IX Title "FFMPEG-HELPER 1"
-X.TH FFMPEG-HELPER 1 2026-05-25 github.com/fjardon/unix-config "FJ Unix Config Commands"
+X.TH FFMPEG-HELPER 1 2026-12-10 github.com/fjardon/unix-config "FJ Unix Config Commands"
 X.\" For nroff, turn off justification.  Always turn off hyphenation; it makes
 X.\" way too many mistakes in technical documents.
 X.if n .ad l
@@ -9269,9 +9261,9 @@ X.SH NAME
 ffmpeg\-helper \- Helper script to record an X\-Window with ffmpeg\-record
 X.SH SYNOPSIS
 X.IX Header "SYNOPSIS"
-\&\fBffmpeg-helper\fR \fB\-h\fR|\fB\-\-help\fR
+\&\fBffmpeg\-helper\fR \fB\-h\fR|\fB\-\-help\fR
 X.PP
-\&\fBffmpeg-helper\fR [\fBOPTIONS\fR] \fB\-o\fR \fIFILE\fR
+\&\fBffmpeg\-helper\fR [\fBOPTIONS\fR] \fB\-o\fR \fIFILE\fR
 X.SH DESCRIPTION
 X.IX Header "DESCRIPTION"
 This tool helps record a specific \fBX11\fR window using \fBffmpeg\fR. When
@@ -9306,9 +9298,9 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the MIT license.
 SHAR_EOF
-  (set 20 26 06 02 08 29 49 'man/ffmpeg-helper.1'
+  (set 20 26 12 10 08 54 47 'man/ffmpeg-helper.1'
    eval "${shar_touch}") && \
-  chmod 0664 'man/ffmpeg-helper.1'
+  chmod 0760 'man/ffmpeg-helper.1'
 if test $? -ne 0
 then ${echo} "restore of man/ffmpeg-helper.1 failed"
 fi
@@ -9316,12 +9308,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'man/ffmpeg-helper.1': 'MD5 check failed'
        ) << \SHAR_EOF
-52095be6e112f7d43d293b42c2496b48  man/ffmpeg-helper.1
+a150546b288bfe1c0ed0736c0c993f6a  man/ffmpeg-helper.1
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'man/ffmpeg-helper.1'` -ne 3189 && \
-  ${echo} "restoration warning:  size of 'man/ffmpeg-helper.1' is not 3189"
+test `LC_ALL=C wc -c < 'man/ffmpeg-helper.1'` -ne 3270 && \
+  ${echo} "restoration warning:  size of 'man/ffmpeg-helper.1' is not 3270"
   fi
 fi
 # ============= man/hyper-v.1 ==============
@@ -9333,7 +9325,7 @@ else
 ${echo} "x - extracting man/hyper-v.1 (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'man/hyper-v.1' &&
 X.\" -*- mode: troff; coding: utf-8 -*-
-X.\" Automatically generated by Pod::Man 5.0102 (Pod::Simple 3.45)
+X.\" Automatically generated by Pod::Man v6.0.2 (Pod::Simple 3.48)
 X.\"
 X.\" Standard preamble:
 X.\" ========================================================================
@@ -9386,10 +9378,13 @@ X.        \}
 X.    \}
 X.\}
 X.rr rF
+X.\"
+X.\" Required to disable full justification in groff 1.23.0.
+X.if n .ds AD l
 X.\" ========================================================================
 X.\"
 X.IX Title "HYPER-V 1"
-X.TH HYPER-V 1 2026-05-25 github.com/fjardon/unix-config "FJ Unix Config Commands"
+X.TH HYPER-V 1 2026-12-10 github.com/fjardon/unix-config "FJ Unix Config Commands"
 X.\" For nroff, turn off justification.  Always turn off hyphenation; it makes
 X.\" way too many mistakes in technical documents.
 X.if n .ad l
@@ -9398,14 +9393,14 @@ X.SH NAME
 hyper\-v \- Starts and stop the hyper\-v windows hypervisor
 X.SH SYNOPSIS
 X.IX Header "SYNOPSIS"
-\&\fBhyper-v\fR \fB\-h\fR|\fB\-\-help\fR
+\&\fBhyper\-v\fR \fB\-h\fR|\fB\-\-help\fR
 X.PP
-\&\fBhyper-v\fR \-\-start
+\&\fBhyper\-v\fR \-\-start
 X.PP
-\&\fBhyper-v\fR \-\-stop
+\&\fBhyper\-v\fR \-\-stop
 X.SH DESCRIPTION
 X.IX Header "DESCRIPTION"
-This tools enables or disables the hyper-v service on Windows 10. Note that for
+This tools enables or disables the hyper\-v service on Windows 10. Note that for
 the change to take effect one has to reboot the computer.
 X.SH OPTIONS
 X.IX Header "OPTIONS"
@@ -9414,10 +9409,10 @@ X.IX Item "-h|--help"
 Print the usage, help and version information for this program and exit.
 X.IP \fBstart\fR 4
 X.IX Item "start"
-Mark the hyper-v service as running the next time windows starts.
+Mark the hyper\-v service as running the next time windows starts.
 X.IP \fBstop\fR 4
 X.IX Item "stop"
-Mark the hyper-v service as not running the next time windows starts.
+Mark the hyper\-v service as not running the next time windows starts.
 X.SH "SEE ALSO"
 X.IX Header "SEE ALSO"
 X.SH AUTHOR
@@ -9430,9 +9425,9 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the MIT license.
 SHAR_EOF
-  (set 20 26 06 02 08 29 49 'man/hyper-v.1'
+  (set 20 26 12 10 08 54 47 'man/hyper-v.1'
    eval "${shar_touch}") && \
-  chmod 0664 'man/hyper-v.1'
+  chmod 0760 'man/hyper-v.1'
 if test $? -ne 0
 then ${echo} "restore of man/hyper-v.1 failed"
 fi
@@ -9440,12 +9435,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'man/hyper-v.1': 'MD5 check failed'
        ) << \SHAR_EOF
-aed89f34674af23268d3102da74db5b0  man/hyper-v.1
+f45200bbff537a00ffd6972daf8b4468  man/hyper-v.1
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'man/hyper-v.1'` -ne 2645 && \
-  ${echo} "restoration warning:  size of 'man/hyper-v.1' is not 2645"
+test `LC_ALL=C wc -c < 'man/hyper-v.1'` -ne 2730 && \
+  ${echo} "restoration warning:  size of 'man/hyper-v.1' is not 2730"
   fi
 fi
 # ============= man/msvc-shell.1 ==============
@@ -9457,7 +9452,7 @@ else
 ${echo} "x - extracting man/msvc-shell.1 (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'man/msvc-shell.1' &&
 X.\" -*- mode: troff; coding: utf-8 -*-
-X.\" Automatically generated by Pod::Man 5.0102 (Pod::Simple 3.45)
+X.\" Automatically generated by Pod::Man v6.0.2 (Pod::Simple 3.48)
 X.\"
 X.\" Standard preamble:
 X.\" ========================================================================
@@ -9510,10 +9505,13 @@ X.        \}
 X.    \}
 X.\}
 X.rr rF
+X.\"
+X.\" Required to disable full justification in groff 1.23.0.
+X.if n .ds AD l
 X.\" ========================================================================
 X.\"
 X.IX Title "MSVC-SHELL 1"
-X.TH MSVC-SHELL 1 2026-05-25 github.com/fjardon/unix-config "FJ Unix Config Commands"
+X.TH MSVC-SHELL 1 2026-12-10 github.com/fjardon/unix-config "FJ Unix Config Commands"
 X.\" For nroff, turn off justification.  Always turn off hyphenation; it makes
 X.\" way too many mistakes in technical documents.
 X.if n .ad l
@@ -9522,9 +9520,9 @@ X.SH NAME
 msvc\-shell \- MS\-VC++ build environment shell spawner
 X.SH SYNOPSIS
 X.IX Header "SYNOPSIS"
-\&\fBmsvc-shell\fR \fB\-h\fR|\fB\-\-help\fR
+\&\fBmsvc\-shell\fR \fB\-h\fR|\fB\-\-help\fR
 X.PP
-\&\fBmsvc-shell\fR [\fBOPTIONS\fR] \fBVC_OPTIONS\fR
+\&\fBmsvc\-shell\fR [\fBOPTIONS\fR] \fBVC_OPTIONS\fR
 X.SH DESCRIPTION
 X.IX Header "DESCRIPTION"
 This tool wraps the \fBvcvarsall.bat\fR batch script provided with visual studio
@@ -9563,9 +9561,9 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the GPL license.
 SHAR_EOF
-  (set 20 26 06 02 08 29 49 'man/msvc-shell.1'
+  (set 20 26 12 10 08 54 47 'man/msvc-shell.1'
    eval "${shar_touch}") && \
-  chmod 0664 'man/msvc-shell.1'
+  chmod 0760 'man/msvc-shell.1'
 if test $? -ne 0
 then ${echo} "restore of man/msvc-shell.1 failed"
 fi
@@ -9573,12 +9571,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'man/msvc-shell.1': 'MD5 check failed'
        ) << \SHAR_EOF
-538dba3644bd7fced3ece9c062d226b9  man/msvc-shell.1
+330c29cf4e3ee54cd631e1d1460d4358  man/msvc-shell.1
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'man/msvc-shell.1'` -ne 3404 && \
-  ${echo} "restoration warning:  size of 'man/msvc-shell.1' is not 3404"
+test `LC_ALL=C wc -c < 'man/msvc-shell.1'` -ne 3485 && \
+  ${echo} "restoration warning:  size of 'man/msvc-shell.1' is not 3485"
   fi
 fi
 # ============= man/plgen.1 ==============
@@ -9590,7 +9588,7 @@ else
 ${echo} "x - extracting man/plgen.1 (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'man/plgen.1' &&
 X.\" -*- mode: troff; coding: utf-8 -*-
-X.\" Automatically generated by Pod::Man 5.0102 (Pod::Simple 3.45)
+X.\" Automatically generated by Pod::Man v6.0.2 (Pod::Simple 3.48)
 X.\"
 X.\" Standard preamble:
 X.\" ========================================================================
@@ -9643,10 +9641,13 @@ X.        \}
 X.    \}
 X.\}
 X.rr rF
+X.\"
+X.\" Required to disable full justification in groff 1.23.0.
+X.if n .ds AD l
 X.\" ========================================================================
 X.\"
 X.IX Title "PLGEN 1"
-X.TH PLGEN 1 2026-05-25 github.com/fjardon/unix-config "FJ Unix Config Commands"
+X.TH PLGEN 1 2026-12-10 github.com/fjardon/unix-config "FJ Unix Config Commands"
 X.\" For nroff, turn off justification.  Always turn off hyphenation; it makes
 X.\" way too many mistakes in technical documents.
 X.if n .ad l
@@ -9717,7 +9718,7 @@ X.IX Item "clear_field_name()"
 Which clears the internal array.
 X.IP "apply_field_name(\fIsub {...}\fR)" 5
 X.IX Item "apply_field_name(sub {...})"
-Which applies the sub on the array's items.
+Which applies the sub on the array\*(Aqs items.
 X.SH DIAGNOSTICS
 X.IX Header "DIAGNOSTICS"
 X.SH "CONFIGURATION AND ENVIRONMENT"
@@ -9740,9 +9741,9 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the GPL license.
 SHAR_EOF
-  (set 20 26 06 02 08 29 49 'man/plgen.1'
+  (set 20 26 12 10 08 54 47 'man/plgen.1'
    eval "${shar_touch}") && \
-  chmod 0664 'man/plgen.1'
+  chmod 0760 'man/plgen.1'
 if test $? -ne 0
 then ${echo} "restore of man/plgen.1 failed"
 fi
@@ -9750,12 +9751,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'man/plgen.1': 'MD5 check failed'
        ) << \SHAR_EOF
-1580b80ebe043e29e8c4384dd5324fd4  man/plgen.1
+653339a2bdabcb3ffede4f1903973a28  man/plgen.1
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'man/plgen.1'` -ne 4366 && \
-  ${echo} "restoration warning:  size of 'man/plgen.1' is not 4366"
+test `LC_ALL=C wc -c < 'man/plgen.1'` -ne 4449 && \
+  ${echo} "restoration warning:  size of 'man/plgen.1' is not 4449"
   fi
 fi
 # ============= man/sixel2tmux.1 ==============
@@ -9767,7 +9768,7 @@ else
 ${echo} "x - extracting man/sixel2tmux.1 (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'man/sixel2tmux.1' &&
 X.\" -*- mode: troff; coding: utf-8 -*-
-X.\" Automatically generated by Pod::Man 5.0102 (Pod::Simple 3.45)
+X.\" Automatically generated by Pod::Man v6.0.2 (Pod::Simple 3.48)
 X.\"
 X.\" Standard preamble:
 X.\" ========================================================================
@@ -9820,23 +9821,26 @@ X.        \}
 X.    \}
 X.\}
 X.rr rF
+X.\"
+X.\" Required to disable full justification in groff 1.23.0.
+X.if n .ds AD l
 X.\" ========================================================================
 X.\"
 X.IX Title "SIXEL2TMUX 1"
-X.TH SIXEL2TMUX 1 2026-05-25 github.com/fjardon/unix-config "FJ Unix Config Commands"
+X.TH SIXEL2TMUX 1 2026-12-10 github.com/fjardon/unix-config "FJ Unix Config Commands"
 X.\" For nroff, turn off justification.  Always turn off hyphenation; it makes
 X.\" way too many mistakes in technical documents.
 X.if n .ad l
 X.nh
 X.SH NAME
-sixel2tmux \- Script converting sixel input into tmux's DCS escape sequence
+sixel2tmux \- Script converting sixel input into tmux\*(Aqs DCS escape sequence
 X.SH SYNOPSIS
 X.IX Header "SYNOPSIS"
 \&\fBsixel2tmux\fR \fB\-h\fR|\fB\-\-help\fR
 X.PP
 \&\fBsixel2tmux\fR [\fBOPTIONS\fR]
 X.PP
-GNUTERM=sixelgd gnuplot \-e 'plot sin(x)' | \fBsixel2tmux\fR
+GNUTERM=sixelgd gnuplot \-e \*(Aqplot sin(x)\*(Aq | \fBsixel2tmux\fR
 X.SH DESCRIPTION
 X.IX Header "DESCRIPTION"
 This tool converts standard input into a \fItmux\fR specific \fBDCS\fR escape sequence
@@ -9854,7 +9858,7 @@ X.IX Item "-t TERMINAL|--terminal=TERMINAL"
 Sets the terminal used to output the tmux DCS escape sequence. In case the
 terminal is not specified, the default value is: \fI/dev/tty\fR.
 X.Sp
-The special name: '\-' means \fIstdout\fR
+The special name: \*(Aq\-\*(Aq means \fIstdout\fR
 X.IP \fB\-l\fR=\fIINCEPTION\fR|\fB\-\-inception\-level\fR=\fIINCEPTION\fR 4
 X.IX Item "-l=INCEPTION|--inception-level=INCEPTION"
 Sets the \fBtmux\fR inception level. This is needed in case you connect to another
@@ -9894,9 +9898,9 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the MIT license.
 SHAR_EOF
-  (set 20 26 06 02 08 29 49 'man/sixel2tmux.1'
+  (set 20 26 12 10 08 54 47 'man/sixel2tmux.1'
    eval "${shar_touch}") && \
-  chmod 0664 'man/sixel2tmux.1'
+  chmod 0760 'man/sixel2tmux.1'
 if test $? -ne 0
 then ${echo} "restore of man/sixel2tmux.1 failed"
 fi
@@ -9904,12 +9908,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'man/sixel2tmux.1': 'MD5 check failed'
        ) << \SHAR_EOF
-eb5dcdec9dac3a637ed8b765d404966e  man/sixel2tmux.1
+c2927a76db35997eb4f20419c8dacdf0  man/sixel2tmux.1
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'man/sixel2tmux.1'` -ne 3949 && \
-  ${echo} "restoration warning:  size of 'man/sixel2tmux.1' is not 3949"
+test `LC_ALL=C wc -c < 'man/sixel2tmux.1'` -ne 4048 && \
+  ${echo} "restoration warning:  size of 'man/sixel2tmux.1' is not 4048"
   fi
 fi
 # ============= man/yank.1 ==============
@@ -9921,7 +9925,7 @@ else
 ${echo} "x - extracting man/yank.1 (text)"
   sed 's/^X//' << 'SHAR_EOF' > 'man/yank.1' &&
 X.\" -*- mode: troff; coding: utf-8 -*-
-X.\" Automatically generated by Pod::Man 5.0102 (Pod::Simple 3.45)
+X.\" Automatically generated by Pod::Man v6.0.2 (Pod::Simple 3.48)
 X.\"
 X.\" Standard preamble:
 X.\" ========================================================================
@@ -9974,10 +9978,13 @@ X.        \}
 X.    \}
 X.\}
 X.rr rF
+X.\"
+X.\" Required to disable full justification in groff 1.23.0.
+X.if n .ds AD l
 X.\" ========================================================================
 X.\"
 X.IX Title "YANK 1"
-X.TH YANK 1 2026-05-25 github.com/fjardon/unix-config "FJ Unix Config Commands"
+X.TH YANK 1 2026-12-10 github.com/fjardon/unix-config "FJ Unix Config Commands"
 X.\" For nroff, turn off justification.  Always turn off hyphenation; it makes
 X.\" way too many mistakes in technical documents.
 X.if n .ad l
@@ -10015,7 +10022,7 @@ terminal is not specified, the default value is: \fI/dev/tty\fR.
 X.IP \fB\-\-tmux\-tty\fR 4
 X.IX Item "--tmux-tty"
 Sets the terminal used to output the OSC 5\-2 escape sequence to the \fBtmux\fR pane
-tty. In case the program is unable to find out \fBtmux\fR pane's tty, the value of
+tty. In case the program is unable to find out \fBtmux\fR pane\*(Aqs tty, the value of
 the \fB\-\-terminal\fR option is taken into account.
 X.IP \fB\-l\fR=\fIINCEPTION\fR|\fB\-\-inception\-level\fR=\fIINCEPTION\fR 4
 X.IX Item "-l=INCEPTION|--inception-level=INCEPTION"
@@ -10060,9 +10067,9 @@ X.PP
 This program is free software; you can redistribute it and/or modify
 it under the MIT license.
 SHAR_EOF
-  (set 20 26 06 02 08 29 49 'man/yank.1'
+  (set 20 26 12 10 08 54 47 'man/yank.1'
    eval "${shar_touch}") && \
-  chmod 0664 'man/yank.1'
+  chmod 0760 'man/yank.1'
 if test $? -ne 0
 then ${echo} "restore of man/yank.1 failed"
 fi
@@ -10070,12 +10077,12 @@ fi
   then (
        ${MD5SUM} -c >/dev/null 2>&1 || ${echo} 'man/yank.1': 'MD5 check failed'
        ) << \SHAR_EOF
-8a840239566b198dd39220e59627cd50  man/yank.1
+da8afbdda3ae40888fb48f6e56075e5b  man/yank.1
 SHAR_EOF
 
 else
-test `LC_ALL=C wc -c < 'man/yank.1'` -ne 4606 && \
-  ${echo} "restoration warning:  size of 'man/yank.1' is not 4606"
+test `LC_ALL=C wc -c < 'man/yank.1'` -ne 4689 && \
+  ${echo} "restoration warning:  size of 'man/yank.1' is not 4689"
   fi
 fi
 if rm -fr ${lock_dir}
