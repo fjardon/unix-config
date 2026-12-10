@@ -11,15 +11,10 @@ if [ -z "${arg}" ] || [ "${arg}" = "--help" ] || [ "${arg}" = "-h" ]; then
     exit 0
 fi
 
-if [ -n "${SYSTEM_PATH}" ]; then
-    echo "Reloading PATH"
-    export PATH="${SYSTEM_PATH}"
-fi
-
+MSYS_CLEAN_PATH="$(echo "${PATH}" | tr ':' '\n' | grep -E  '^/cygdrive/' | tr '\n' ':' | sed -E -e 's/:+$//g')"
 
 if [ "--git-bash" = "${arg}" ]; then
     unset BASH_PROFILE_LOADED
-    SYSTEM_PATH="${SYSTEM_PATH//\/cygdrive\///}"
     BINDIR="$(cygpath -u "${PROGRAMFILES}\Git\bin")"
     "${BINDIR}/bash" -l -i
 elif [ "--ucrt64" = "${arg}" ]; then
@@ -28,10 +23,11 @@ elif [ "--ucrt64" = "${arg}" ]; then
         echo "MSYS_HOME not defined. Using default: '${MSYS_HOME}'"
     fi
     unset BASH_PROFILE_LOADED
-    SYSTEM_PATH="${SYSTEM_PATH//\/cygdrive\///}"
-    BINDIR="$(cygpath -u "${MSYS_HOME}/usr/bin")"
-    export MSYSTEM=UCRT64
-    export MSYS2_PATH_TYPE=inherit
-    "${BINDIR}/bash" -l -i
+    BINDIR="$(cygpath -u "${MSYS_HOME}")"
+    PATH="${MSYS_CLEAN_PATH}"
+    "${BINDIR}/msys2_shell.cmd" -defterm -no-start -ucrt64 -use-full-path
+    # export MSYSTEM=UCRT64
+    # export MSYS2_PATH_TYPE=original
+    # "${BINDIR}/usr/bin/bash" -l -i
 fi
 

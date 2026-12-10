@@ -21,9 +21,13 @@ goto:unknownArg
 goto:end
 
 :runUcrt64
-set MSYSTEM=UCRT64
-set MSYS2_PATH_TYPE=inherit
-"C:\msys64\usr\bin\bash" -l -i
+rem set MSYSTEM=UCRT64
+rem set MSYS2_PATH_TYPE=inherit
+rem set MSYS2_PATH_TYPE=original
+rem "C:\msys64\usr\bin\bash" -l -i
+rem set SYSTEM_PATH=
+rem set SYSTEM_PATH=%PATH%
+msys2_shell.cmd -ucrt64 -defterm -no-start -use-full-path
 goto:end
 
 :printHelp
